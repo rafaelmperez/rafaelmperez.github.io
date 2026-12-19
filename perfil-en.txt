@@ -6,7 +6,7 @@ I am looking for a junior systems administration or IT support role. At REVEX Fr
 
 Entry-level systems and defensive cybersecurity, automation, applied AI, digital projects and technical training.
 
-ASIR in progress (network systems administration, Spain) · Google Cybersecurity · Cisco CCST Networking and Cybersecurity · Microsoft Azure Fundamentals (AZ-900). Spanish and fluent French.
+Spanish vocational qualification in IT systems and networking (SMR) · Network systems administration (ASIR) in progress · ILERNA · Google Cybersecurity · Cisco CCST Networking and Cybersecurity · Microsoft Azure Fundamentals (AZ-900). Spanish and fluent French.
 
 Linux · hardening
 In my Ubuntu 24.04 LTS lab, the Lynis index rose from 68 to 87 after I applied and checked the changes.
@@ -22,7 +22,7 @@ https://rafaelmperez.com/ialocal.html
 
 Detection and response · H-SHIELD
 SME environment simulation: secure baseline, monitoring and proportionate response.
-https://rafaelmperez.com/#hshield
+https://rafaelmperez.com/casos/h-shield.html
 
 Digital development · creative direction
 Herrera Hoy: public cultural platform featuring music, film, art, catalogue, atlas and audio player.

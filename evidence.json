@@ -1,6 +1,7 @@
 {
   "format": "portfolio-evidence-v1 (custom, not an ATS standard)",
-  "status": "R12",
+  "status": "R15",
+  "support_example": {"url":"encaje-sistemas.html#ticket","type":"Simulación didáctica con datos ficticios"},
   "date": "2026-12-19",
   "person": {
     "name": "Rafael Moreno Pérez",
@@ -12,7 +13,7 @@
     "es": {
       "summary": "Busco un puesto junior en sistemas o soporte técnico. En REVEX France (2022–2025) resolví incidencias de Windows, Office 365 y red en soporte de primer nivel. Gestioné cuentas y permisos en Active Directory y colaboré con el segundo nivel en los casos complejos.",
       "areas_of_interest": "Sistemas y ciberseguridad defensiva (perfiles de entrada), automatización, IA aplicada, proyectos digitales y formación técnica.",
-      "education_and_languages": "ASIR en curso · Google Cybersecurity · Cisco CCST Networking y Cybersecurity · Microsoft Azure Fundamentals (AZ-900). Español y francés fluido.",
+      "education_and_languages": "Técnico en Sistemas Microinformáticos y Redes (SMR) · ASIR en curso · ILERNA · Google Cybersecurity · Cisco CCST Networking y Cybersecurity · Microsoft Azure Fundamentals (AZ-900). Español y francés fluido.",
       "scope_note": "Los casos distinguen los ejercicios de laboratorio de los proyectos publicados.",
       "evidence": [
         {
@@ -44,8 +45,8 @@
           "skill": "Detección y respuesta · H-SHIELD",
           "claim": "Simulación de un entorno PYME; baseline, monitorización y respuesta proporcional.",
           "evidence_type": "Laboratorio descrito",
-          "source": "index.html#hshield",
-          "production_source": "https://rafaelmperez.com/#hshield"
+          "source": "casos/h-shield.html",
+          "production_source": "https://rafaelmperez.com/casos/h-shield.html"
         },
         {
           "id": "hh",
@@ -76,7 +77,7 @@
     "fr": {
       "summary": "Je recherche un poste junior en administration systèmes ou en assistance informatique. Chez REVEX France (2022–2025), j’ai assuré le support de premier niveau sur Windows, Office 365 et les réseaux. J’ai géré les comptes et les accès dans Active Directory et travaillé avec le support de niveau 2 sur les incidents complexes.",
       "areas_of_interest": "Systèmes et cybersécurité défensive (postes débutants), automatisation, IA appliquée, projets numériques et formation technique.",
-      "education_and_languages": "ASIR en cours (administration des systèmes et réseaux en Espagne) · Google Cybersecurity · Cisco CCST Networking et Cybersecurity · Microsoft Azure Fundamentals (AZ-900). Espagnol et français courant.",
+      "education_and_languages": "Diplôme espagnol de technicien en informatique et réseaux (SMR) · Administration des systèmes et réseaux (ASIR) en cours · ILERNA · Google Cybersecurity · Cisco CCST Networking et Cybersecurity · Microsoft Azure Fundamentals (AZ-900). Espagnol et français courant.",
       "scope_note": "Les études de cas distinguent les exercices en laboratoire des projets publiés.",
       "evidence": [
         {
@@ -108,8 +109,8 @@
           "skill": "Détection et réponse · H-SHIELD",
           "claim": "Simulation d’un environnement PME : configuration de référence, surveillance et réponse proportionnée.",
           "evidence_type": "Laboratoire décrit",
-          "source": "index.html#hshield",
-          "production_source": "https://rafaelmperez.com/#hshield"
+          "source": "casos/h-shield.html",
+          "production_source": "https://rafaelmperez.com/casos/h-shield.html"
         },
         {
           "id": "hh",
@@ -140,7 +141,7 @@
     "en": {
       "summary": "I am looking for a junior systems administration or IT support role. At REVEX France (2022–2025), I provided first-line support for Windows, Office 365 and network issues. I managed accounts and permissions in Active Directory and worked with second-line support on complex incidents.",
       "areas_of_interest": "Entry-level systems and defensive cybersecurity, automation, applied AI, digital projects and technical training.",
-      "education_and_languages": "ASIR in progress (network systems administration, Spain) · Google Cybersecurity · Cisco CCST Networking and Cybersecurity · Microsoft Azure Fundamentals (AZ-900). Spanish and fluent French.",
+      "education_and_languages": "Spanish vocational qualification in IT systems and networking (SMR) · Network systems administration (ASIR) in progress · ILERNA · Google Cybersecurity · Cisco CCST Networking and Cybersecurity · Microsoft Azure Fundamentals (AZ-900). Spanish and fluent French.",
       "scope_note": "The case studies distinguish lab exercises from published projects.",
       "evidence": [
         {
@@ -172,8 +173,8 @@
           "skill": "Detection and response · H-SHIELD",
           "claim": "SME environment simulation: secure baseline, monitoring and proportionate response.",
           "evidence_type": "Described lab",
-          "source": "index.html#hshield",
-          "production_source": "https://rafaelmperez.com/#hshield"
+          "source": "casos/h-shield.html",
+          "production_source": "https://rafaelmperez.com/casos/h-shield.html"
         },
         {
           "id": "hh",

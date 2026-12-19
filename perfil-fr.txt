@@ -6,7 +6,7 @@ Je recherche un poste junior en administration systèmes ou en assistance inform
 
 Systèmes et cybersécurité défensive (postes débutants), automatisation, IA appliquée, projets numériques et formation technique.
 
-ASIR en cours (administration des systèmes et réseaux en Espagne) · Google Cybersecurity · Cisco CCST Networking et Cybersecurity · Microsoft Azure Fundamentals (AZ-900). Espagnol et français courant.
+Diplôme espagnol de technicien en informatique et réseaux (SMR) · Administration des systèmes et réseaux (ASIR) en cours · ILERNA · Google Cybersecurity · Cisco CCST Networking et Cybersecurity · Microsoft Azure Fundamentals (AZ-900). Espagnol et français courant.
 
 Linux · durcissement
 Dans mon laboratoire Ubuntu 24.04 LTS, l’indice Lynis est passé de 68 à 87 après application et vérification des changements.
@@ -22,7 +22,7 @@ https://rafaelmperez.com/ialocal.html
 
 Détection et réponse · H-SHIELD
 Simulation d’un environnement PME : configuration de référence, surveillance et réponse proportionnée.
-https://rafaelmperez.com/#hshield
+https://rafaelmperez.com/casos/h-shield.html
 
 Développement numérique · direction créative
 Herrera Hoy : plateforme culturelle publique avec musique, cinéma, art, catalogue, atlas et lecteur.

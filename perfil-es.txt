@@ -6,7 +6,7 @@ Busco un puesto junior en sistemas o soporte técnico. En REVEX France (2022–2
 
 Sistemas y ciberseguridad defensiva (perfiles de entrada), automatización, IA aplicada, proyectos digitales y formación técnica.
 
-ASIR en curso · Google Cybersecurity · Cisco CCST Networking y Cybersecurity · Microsoft Azure Fundamentals (AZ-900). Español y francés fluido.
+Técnico en Sistemas Microinformáticos y Redes (SMR) · ASIR en curso · ILERNA · Google Cybersecurity · Cisco CCST Networking y Cybersecurity · Microsoft Azure Fundamentals (AZ-900). Español y francés fluido.
 
 Linux · bastionado
 En mi laboratorio de Ubuntu 24.04 LTS, el índice Lynis pasó de 68 a 87 tras aplicar y revisar los cambios.
@@ -22,7 +22,7 @@ https://rafaelmperez.com/ialocal.html
 
 Detección y respuesta · H-SHIELD
 Simulación de un entorno PYME; baseline, monitorización y respuesta proporcional.
-https://rafaelmperez.com/#hshield
+https://rafaelmperez.com/casos/h-shield.html
 
 Desarrollo digital · dirección creativa
 Herrera Hoy: plataforma cultural pública con música, cine, arte, catálogo, atlas y reproductor.
