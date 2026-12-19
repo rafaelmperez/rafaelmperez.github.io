@@ -1,76 +1,39 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Implementación y activación de UFW en sistemas Linux. Proyecto de ciberseguridad con Ubuntu, Parrot OS, Bash, OpenSSH y más. Portafolio de Rafael M. Pérez, Sysadmin Junior.">
-  <title>Implementación y Activación UFW | Portafolio Rafael M.Pérez | Sysadmin Junior</title>
-
-  <!-- Estilos y recursos -->
-  <link rel="stylesheet" href="assets/css/tailwind.min.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-  <link rel="icon" href="favicon.png" type="image/x-icon">
-</head>
-  
-   <!-- ✅ Open Graph (Facebook, LinkedIn, WhatsApp) -->
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Implementación y Activación UFW" />
-  <meta property="og:description" content="Portafolio Rafael M.Pérez | Sysadmin Junior" />
-  <meta property="og:image" content="https://rafaelmperez.com/assets/img/vistapreliminarufw.jpg" />
-  <meta property="og:url" content="https://rafaelmperez.com/activacionufw.html" />
-  <meta property="og:locale" content="es_ES" />
-  <meta property="og:image" content="https://rafaelmperez.com/assets/img/vistapreliminarufw.jpg" />
-  <meta property="og:image:type" content="image/webp" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-<body>
-  <!-- Aquí va el contenido de tu página -->
-</body>
-</html>
-
-
-<!-- Google Fonts optimizado -->
-<link rel="preload" href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap" as="style">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap" media="print" onload="this.media='all'">
-
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-
-<!-- TailwindCSS -->
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-  tailwind.config = {
-    theme: { ... }
-  }
-</script>
-
-
-</head>
-
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-  tailwind.config = {
-    theme: {
-      extend: {
-        colors: {
-          'nav-bg': '#000000',          // fondo negro
-          'nav-text': 'rgb(255, 204, 0)', // texto amarillo vibrante
-          'nav-hover': '#FFB800'        // color hover amarillo más oscuro
-        }
-      }
-    }
-  }
-</script>
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"/>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Activación de UFW en Linux | Rafael Moreno Pérez">
+<meta property="og:description" content="Implementación y activación de UFW en sistemas Linux. Proyecto de ciberseguridad con Ubuntu, Parrot OS, Bash, OpenSSH y más. Portafolio de Rafael M. Pérez, Sysadmin Junior.">
+<meta property="og:url" content="https://rafaelmperez.com/activacionufw.html">
+<meta property="og:site_name" content="Rafael Moreno Pérez">
+<meta property="og:image" content="https://rafaelmperez.com/social/activacionufw-v1.jpg">
+<meta property="og:image:secure_url" content="https://rafaelmperez.com/social/activacionufw-v1.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rafael Moreno Pérez · Activación de UFW en Linux">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Activación de UFW en Linux | Rafael Moreno Pérez">
+<meta name="twitter:description" content="Implementación y activación de UFW en sistemas Linux. Proyecto de ciberseguridad con Ubuntu, Parrot OS, Bash, OpenSSH y más. Portafolio de Rafael M. Pérez, Sysadmin Junior.">
+<meta name="twitter:image" content="https://rafaelmperez.com/social/activacionufw-v1.jpg">
+<meta name="twitter:image:alt" content="Rafael Moreno Pérez · Activación de UFW en Linux">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Activación de UFW en Linux | Rafael Moreno Pérez</title>
+<meta name="description" content="Implementación y activación de UFW en sistemas Linux. Proyecto de ciberseguridad con Ubuntu, Parrot OS, Bash, OpenSSH y más. Portafolio de Rafael M. Pérez, Sysadmin Junior."><link rel="canonical" href="https://rafaelmperez.com/activacionufw.html">
 
 
 
-<body class="bg-gray-100 text-gray-800 font-sans">
+<link rel="icon" href="favicon.png"><link rel="stylesheet" href="assets/css/tailwind.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap">
+</head><body class="bg-gray-100 text-gray-800 font-sans">
 
   <!-- Header -->
 <header class="p-6 shadow-lg font-montserrat bg-black text-yellow-400">
   <div class="max-w-6xl mx-auto flex items-center justify-between">
     <!-- Título -->
     <h1 class="text-2xl font-bold">
-      Portafolio Rafael M.Pérez | Sysadmin Junior
+      <a href="index.html">Rafael Moreno Pérez · Sistemas</a>
     </h1>
 
     <!-- Imagen pequeña a la derecha -->
@@ -89,9 +52,7 @@
 
   <!-- Logo insertado -->
 <div class="flex justify-center mb-6">
-  <img src="https://rafaelmperez.com/assets/img/logoufw.jpg" 
-       alt="Logo UFW" 
-       style="width: 50%; max-width: 800px; height: auto; display: block; margin: 0 auto 1.5rem;">
+  <img src="assets/img/logoufw.jpg" alt="Logo UFW" style="width: 50%; max-width: 800px; height: auto; display: block; margin: 0 auto 1.5rem;">
 </div>
 
 <!-- 📑 Índice del proyecto (navegador horizontal) -->
@@ -117,25 +78,24 @@
 <!-- Sección Desafío -->
 <h3 id="desafio" class="text-xl font-semibold mt-8 mb-4 font-montserrat">Desafío:</h3>
 
-<ul class="list-disc list-inside text-black mb-6">
+<p>
   Este ejercicio técnico aborda la necesidad de fortificar la seguridad de sistemas Linux mediante la activación y configuración de un firewall local. Muchos entornos operan sin restricciones de tráfico entrante, lo que representa un riesgo significativo. El objetivo es aplicar UFW (Uncomplicated Firewall) para establecer políticas de acceso claras, minimizar la superficie de ataque y garantizar que solo los servicios autorizados estén expuestos.
 
   Como parte del proceso de validación, se ha incluido la configuración y prueba de acceso remoto mediante SSH desde una máquina cliente con Parrot OS. Esta integración permite comprobar que UFW no solo bloquea el tráfico no deseado, sino que también permite conexiones legítimas y funcionales bajo condiciones seguras.
-</ul>
+</p>
 
 
 <!-- Sección Tecnologías -->
-<h3 id="tecnologias utilizadas" class="text-xl font-semibold mt-8 mb-4 font-montserrat scroll-mt-24">
-</h3>
+<span id="tecnologias utilizadas" class="block scroll-mt-24"></span>
 <h3 class="text-xl font-semibold mt-8 mb-4 font-montserrat">Tecnologías utilizadas:</h3>
 
 <!-- Logos en fila arriba -->
 <div class="flex gap-4 mb-4">
-  <img src="https://rafaelmperez.github.io/assets/img/tecnologiaubuntu.jpg" alt="Ubuntu" class="w-12 h-12">
-  <img src="https://rafaelmperez.github.io/assets/img/tecnologiaparrot.jpg" alt="Parrot OS" class="w-12 h-12">
-  <img src="https://rafaelmperez.github.io/assets/img/tecnologia bash.jpg" alt="Bash" class="w-12 h-12">
-  <img src="https://rafaelmperez.github.io/assets/img/ufwtecnologia.jpg" alt="UFW" class="w-12 h-12">
-  <img src="https://rafaelmperez.github.io/assets/img/sshtecnologia.jpg" alt="OpenSSH" class="w-12 h-12">
+  <img src="assets/img/tecnologiaubuntu.jpg" alt="Ubuntu" class="w-12 h-12">
+  <img src="assets/img/tecnologiaparrot.jpg" alt="Parrot OS" class="w-12 h-12">
+  <img src="assets/img/tecnologia bash.jpg" alt="Bash" class="w-12 h-12">
+  <img src="assets/img/ufwtecnologia.jpg" alt="UFW" class="w-12 h-12">
+  <img src="assets/img/sshtecnologia.jpg" alt="OpenSSH" class="w-12 h-12">
 </div>
 
 <ul class="list-disc list-inside text-black">
@@ -152,18 +112,14 @@
     </ul>
 
     <!-- Sección Pasos -->
-<h3 id="pasos realizados" class="text-xl font-semibold mt-8 mb-4 font-montserrat scroll-mt-24">
-</h3>
+<span id="pasos realizados" class="block scroll-mt-24"></span>
     <h3 class="text-xl font-semibold mt-8 mb-4 font-montserrat">Pasos realizados:</h3>
-<ol class="list-decimal text-black space-y-8">
-  <li>
+<ol class="list-decimal text-black space-y-8"><li>
 <p class="mb-2"><strong>Actualización del sistema e instalación de UFW:</strong></p>
     <p class="text-black mb6">
-      Para comenzar, se ejecutó la actualización del sistema con el comando <code class="bg-gray-200 px-1 rounded">sudo apt update && sudo apt upgrade -y</code>, lo que garantiza que todos los paquetes estén en su versión más reciente. A continuación, se procedió con la instalación de <strong>UFW (Uncomplicated Firewall)</strong> mediante <code class="bg-gray-200 px-1 rounded">sudo apt install ufw -y</code>. Esta herramienta permite gestionar reglas de firewall de forma sencilla y efectiva, ideal para entornos Linux donde se requiere control de tráfico entrante y saliente.
+      Para comenzar, se ejecutó la actualización del sistema con el comando <code class="bg-gray-200 px-1 rounded">sudo apt update &amp;&amp; sudo apt upgrade -y</code>, lo que garantiza que todos los paquetes estén en su versión más reciente. A continuación, se procedió con la instalación de <strong>UFW (Uncomplicated Firewall)</strong> mediante <code class="bg-gray-200 px-1 rounded">sudo apt install ufw -y</code>. Esta herramienta permite gestionar reglas de firewall de forma sencilla y efectiva, ideal para entornos Linux donde se requiere control de tráfico entrante y saliente.
     </p>
-  </li>
-
-  <li>
+  </li><li>
     <p class="mb-2"><strong>Establecimiento de políticas por defecto:</strong></p> 
     <p class="text-black mb6">
       Tras instalar UFW, se verificó su correcta instalación ejecutando <code class="bg-gray-200 px-1 rounded">ufw --version</code>. Este comando muestra la versión instalada y confirma que el firewall está disponible en el sistema. Si se presenta algún error o advertencia, se recomienda revisar los permisos, el estado del paquete o reinstalarlo.
@@ -171,65 +127,53 @@
     <p class="text-black mb6">
       A continuación, se definieron las políticas por defecto del firewall. Estas reglas establecen el comportamiento general ante el tráfico entrante y saliente:
     </p>
-<pre class="bg-gray-100 p-4 rounded text-sm text-black overflow-x-auto mb-4">
-<code class="bg-gray-200 px-1 rounded">sudo ufw default deny incoming</code>
+<pre class="bg-gray-100 p-4 rounded text-sm text-black overflow-x-auto mb-4"><code class="bg-gray-200 px-1 rounded">sudo ufw default deny incoming</code>
 <code class="bg-gray-200 px-1 rounded">sudo ufw default allow outgoing</code>
     </pre>
     <p class="text-black mb6">
       Con estas configuraciones, se bloquea todo el tráfico entrante no autorizado, mientras se permite el tráfico saliente. Esta política es ideal para servidores que deben protegerse de accesos externos no deseados, pero que necesitan comunicarse con otros servicios o realizar actualizaciones.
     </p>
-  </li>
-
-  <li>
+  </li><li>
     <p class="mb-2"><strong>Permitir acceso SSH:</strong></p>
     <p class="text-black mb6">
       Antes de activar UFW, es fundamental permitir el acceso por SSH si estás conectado remotamente al servidor. De lo contrario, podrías bloquear tu propia conexión y perder el acceso. Para habilitar el puerto estándar de SSH (22), se ejecuta el siguiente comando:
     </p>
-<pre class="bg-gray-100 p-4 rounded text-base text-black overflow-x-auto mb-4">
-    <code class="bg-gray-200 px-1 rounded">sudo ufw allow ssh</code>
+<pre class="bg-gray-100 p-4 rounded text-base text-black overflow-x-auto mb-4">    <code class="bg-gray-200 px-1 rounded">sudo ufw allow ssh</code>
     </pre>
     <p class="text-black mb6">
       En caso de haber modificado el puerto SSH por razones de seguridad (por ejemplo, al <code class="bg-gray-200 px-1 rounded">2222</code>), se debe especificar el nuevo puerto en la regla:
     </p>
-<pre class="bg-gray-100 p-4 rounded text-sm text-black overflow-x-auto mb-4">
-    <code class="bg-gray-200 px-1 rounded">sudo ufw allow 2222/tcp</code>
+<pre class="bg-gray-100 p-4 rounded text-sm text-black overflow-x-auto mb-4">    <code class="bg-gray-200 px-1 rounded">sudo ufw allow 2222/tcp</code>
     </pre>
     <p class="text-black mb6">
       Esta configuración garantiza que el acceso remoto permanezca disponible una vez que el firewall esté activo. Es una medida preventiva esencial para evitar bloqueos involuntarios, especialmente en entornos sin acceso físico al servidor.
     </p>
-  </li>
-
-  <li>
+  </li><li>
     <p class="mb-2"><strong>Activar el firewall:</strong></p> 
-<img src="https://rafaelmperez.github.io/assets/img/activarufw.jpg" alt="Activar el firewall" style="width:100%; max-width:900px;" class="rounded-lg shadow-md">
+<img src="assets/img/activarufw.jpg" alt="Activar el firewall" style="width:100%; max-width:900px;" class="rounded-lg shadow-md">
     <p class="text-black mb6">
       Una vez definidas las políticas por defecto y permitidos los accesos necesarios (como SSH), se procede a activar el firewall. Este paso aplica todas las reglas configuradas y comienza a proteger el sistema de forma efectiva:
     </p>
-<pre class="bg-gray-100 p-4 rounded text-sm text-black overflow-x-auto mb-4">
-<code class="bg-gray-200 px-1 rounded">sudo ufw enable</code>
+<pre class="bg-gray-100 p-4 rounded text-sm text-black overflow-x-auto mb-4"><code class="bg-gray-200 px-1 rounded">sudo ufw enable</code>
     </pre>
     <p class="text-black mb6">
       El sistema solicitará confirmación antes de activar UFW. Tras aceptar, el firewall entra en funcionamiento y comienza a aplicar las reglas definidas. Es recomendable realizar este paso con precaución, especialmente si se está conectado remotamente.
     </p>
-  </li>
-
-  <li>
+  </li><li>
     <p class="mb-2"><strong>Verificar el estado y las reglas:</strong></p> 
-<img src="https://rafaelmperez.github.io/assets/img/verificarestado.jpg" alt="Activar el firewall" style="width:100%; max-width:900px;" class="rounded-lg shadow-md">
+<img src="assets/img/verificarestado.jpg" alt="Activar el firewall" style="width:100%; max-width:900px;" class="rounded-lg shadow-md">
     <p class="text-black mb6">
       Para confirmar que UFW está activo y que las reglas se han aplicado correctamente, se utiliza el siguiente comando. Este muestra el estado actual del firewall, las políticas por defecto y las reglas específicas habilitadas:
     </p>
     <pre class="bg-gray-100 p-4 rounded text-sm text-black overflow-x-auto mb-4">
-
     <code class="bg-gray-200 px-1 rounded">sudo ufw status verbose</code>
     </pre>
     <p class="text-black mb6">
       El modo <code class="bg-gray-200 px-1 rounded">verbose</code> ofrece una vista detallada, ideal para auditorías o revisiones técnicas. Si alguna regla no aparece como esperada, se recomienda revisar la configuración o consultar los registros del sistema.
     </p>
-  </li>
-  <li>
+  </li><li>
   <p class="mb-2"><strong>Pruebas de acceso:</strong></p>
-  <img src="https://rafaelmperez.github.io/assets/img/nmap.jpg" alt="Activar el firewall" style="width:80%; max-width:900px;" class="rounded-lg shadow-md">
+  <img src="assets/img/nmap.jpg" alt="Activar el firewall" style="width:80%; max-width:900px;" class="rounded-lg shadow-md">
 
 <p class="text-black mb-6">
     Una vez activado UFW, es fundamental realizar pruebas desde otro equipo o máquina virtual para verificar que las reglas están funcionando correctamente. Estas pruebas permiten validar que el tráfico no autorizado está siendo bloqueado y que los servicios permitidos siguen accesibles.
@@ -242,18 +186,15 @@
   <p class="text-black mb-4">
     Para realizar un escaneo de puertos, puedes utilizar la herramienta <strong>nmap</strong> desde otro equipo. El siguiente comando escanea los primeros 1000 puertos del servidor:
   </p>
-  <pre class="bg-gray-100 p-4 rounded text-sm text-black overflow-x-auto mb-4">
-<code class="bg-gray-200 px-1 rounded">nmap -p 1-1000 &lt;IP-del-servidor&gt;</code>
+  <pre class="bg-gray-100 p-4 rounded text-sm text-black overflow-x-auto mb-4"><code class="bg-gray-200 px-1 rounded">nmap -p 1-1000 &lt;IP-del-servidor&gt;</code>
   </pre>
   <p class="text-black">
     Si el firewall está correctamente configurado, deberías ver únicamente los puertos que has permitido explícitamente (como el de SSH). Esta prueba confirma que UFW está filtrando el tráfico como se espera.
   </p>
-</li>
-
-<ol class="list-decimal list-outside pl-6 text-black space-y-8" start="7">
+</li></ol><ol class="list-decimal list-outside pl-6 text-black space-y-8" start="7">
   <li>
     <p class="mb-2"><strong>Acceso remoto controlado (SSH):</strong></p>
-      <img src="https://rafaelmperez.github.io/assets/img/sshconnect.jpg" alt="Acceso SSH" style="width:80%; max-width:900px;" class="rounded-lg shadow-md">
+      <img src="assets/img/sshconnect.jpg" alt="Acceso SSH" style="width:80%; max-width:900px;" class="rounded-lg shadow-md">
     <p class="text-black mb-6 leading-relaxed">
       Como parte de la validación del firewall, se configuró y probó el acceso remoto mediante SSH 
       desde una máquina virtual con Parrot OS hacia el servidor Ubuntu. 
@@ -261,39 +202,27 @@
       esté habilitado y las reglas de UFW lo permitan.
     </p>
   </li>
-</ol>
-
-
-<ul class="list-disc list-inside text-black mb-4">
+</ol><ul class="list-disc list-inside text-black mb-4">
   <li>Se creó el usuario <code class="bg-gray-200 px-1 rounded">world</code> en el servidor Ubuntu.</li>
   <li>Se verificó que el servicio SSH estuviera activo y escuchando en el puerto 22.</li>
   <li>Se intentó la conexión desde Parrot OS utilizando el comando <code class="bg-gray-200 px-1 rounded">ssh world@&lt;IP-del-servidor&gt;</code>.</li>
   <li>Se detectó lentitud en la respuesta de la terminal, lo cual se resolvió ajustando la configuración del servidor SSH.</li>
-</ul>
-<p class="text-black mb-4">
+</ul><p class="text-black mb-4">
   Para mejorar el rendimiento de la conexión, se modificaron los siguientes parámetros en el archivo <code class="bg-gray-200 px-1 rounded">/etc/ssh/sshd_config</code>:
-</p>
-<pre class="bg-gray-100 p-4 rounded text-sm text-black overflow-x-auto mb-4">
-<code class="bg-gray-200 px-1 rounded">UseDNS no
+</p><pre class="bg-gray-100 p-4 rounded text-sm text-black overflow-x-auto mb-4"><code class="bg-gray-200 px-1 rounded">UseDNS no
 GSSAPIAuthentication no</code>
-</pre>
-<p class="text-black mb-4">
+</pre><p class="text-black mb-4">
   Además, se verificó que el usuario tuviera asignado un shell válido (<code class="bg-gray-200 px-1 rounded">/bin/bash</code>) y se renombraron temporalmente los archivos de inicio (<code class="bg-gray-200 px-1 rounded">.bashrc</code> y <code class="bg-gray-200 px-1 rounded">.profile</code>) para descartar bloqueos en la sesión.
-</p>
-<p class="text-black mb-4">
+</p><p class="text-black mb-4">
   Finalmente, se logró establecer una conexión SSH estable y funcional, confirmando que el firewall permite el acceso remoto de forma controlada. Esta prueba valida que las reglas de UFW están correctamente aplicadas y que el servicio SSH está operativo bajo condiciones seguras.
 </p>
 
 
-</ol>
-
-
 <!-- Sección Conclusión -->
-<h3 id="conclusiones" class="text-xl font-semibold mt-8 mb-4 font-montserrat scroll-mt-24">
-</h3>
+<span id="conclusiones" class="block scroll-mt-24"></span>
 <div class="p-4 sm:p-6 mt-16 mb-6 bg-white rounded-lg shadow-md">
   <h3 class="text-lg sm:text-xl font-semibold mt-6 mb-2 font-montserrat">
-    Resultado & Conclusiones:
+    Resultado &amp; Conclusiones:
   </h3>
 
 
@@ -332,12 +261,12 @@ GSSAPIAuthentication no</code>
 
 
 
-</div>
+
 
 
 
 <div class="flex items-center">
-  <a href="" class="text-sm flex items-center ml-auto text-black">
+  <a href="ialocal.html" class="text-sm flex items-center ml-auto text-black">
     Siguiente práctica técnica <span class="ml-1">→</span>
   </a>
 </div>
@@ -351,5 +280,5 @@ GSSAPIAuthentication no</code>
 </footer>
 
 
-</body>
-</html>
+
+</body></html>

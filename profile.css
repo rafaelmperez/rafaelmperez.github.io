@@ -1,0 +1,14 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f4f3ed;color:#172826;font:16px/1.65 system-ui,sans-serif}main,nav,footer{max-width:1080px;margin:auto;padding:20px clamp(18px,5vw,60px)}nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-bottom:1px solid #c5cdc3}nav div{display:flex;gap:14px;flex-wrap:wrap}a{color:#254a3e;text-underline-offset:4px}a:focus-visible{outline:3px solid #9c452a;outline-offset:3px}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.12;letter-spacing:-.04em}h1{font-size:clamp(44px,7vw,80px);margin:18px 0}h2{font-size:clamp(27px,4vw,41px);margin:34px 0 12px}.eyebrow{font-size:12px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#87391f}.lead{max-width:760px;font-size:19px;color:#40534a}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}.btn{display:inline-flex;align-items:center;padding:11px 16px;min-height:44px;background:#172b28;color:#fff;text-decoration:none}.btn.secondary{background:transparent;border:1px solid #53675c;color:#172826}.case{border-top:1px solid #c5cdc3;padding:17px 0;display:grid;grid-template-columns:1fr 1.8fr;gap:20px}.case h3{margin:0;font-size:17px}.case p{margin:0 0 8px}.case small{color:#40534a;display:block;margin-top:8px}.note{font-size:13px;border-left:3px solid #9c452a;padding:10px 15px;background:#e8e9df}.skip{position:absolute;top:-150px;left:10px}.skip:focus{top:0;background:white;padding:10px}footer{font-size:13px;border-top:1px solid #c5cdc3}@media(max-width:600px){.case{grid-template-columns:1fr;gap:6px}.lead{font-size:17px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.print8{font:inherit;cursor:pointer}.print8:focus-visible{outline:3px solid #9c452a;outline-offset:3px}@media print{@page{size:A4;margin:16mm}body{background:white;color:black;font:10.5pt/1.35 Arial,sans-serif}main{padding:0;max-width:none}nav,.actions,footer,.skip{display:none!important}h1,h2{font-family:Arial,sans-serif;letter-spacing:0;line-height:1.15}h1{font-size:23pt;margin:6pt 0}h2{font-size:14pt;margin:12pt 0 5pt}.lead{font-size:11pt;color:black}.case{display:block;break-inside:avoid;padding:6pt 0}.case h3{font-size:11pt}.case small{margin:0;color:black}.case p{margin:2pt 0}.note{font-size:9pt;background:white;color:black}a{color:black}p{margin:5pt 0}}.profile-contact8{font-size:13px;overflow-wrap:anywhere}@media print{.profile-contact8{font-size:10pt}.profile-contact8 a{text-decoration:none}}
+@media print{
+@page{size:A4;margin:13mm 15mm}
+body{font:10pt/1.22 Arial,sans-serif}
+h1{font-size:21pt;margin:3pt 0}
+h2{font-size:12pt;margin:6pt 0 3pt}
+.case{padding:3pt 0}
+.case h3,.case small{display:inline;margin:0 6pt 0 0}
+.case h3{font-size:10pt}
+.case p,p{margin:2pt 0}
+.lead{font-size:10.5pt}
+.note{padding:4pt;margin:3pt 0}
+}

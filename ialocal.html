@@ -1,76 +1,39 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Implementación y activación de UFW en sistemas Linux. Proyecto de ciberseguridad con Ubuntu, Parrot OS, Bash, OpenSSH y más. Portafolio de Rafael M. Pérez, Sysadmin Junior.">
-  <title>Instalación de IA Local con Ollama | Portafolio Rafael M.Pérez | Sysadmin Junior</title>
-
-  <!-- Estilos y recursos -->
-  <link rel="stylesheet" href="assets/css/tailwind.min.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-  <link rel="icon" href="favicon.png" type="image/x-icon">
-</head>
-  
-   <!-- ✅ Open Graph (Facebook, LinkedIn, WhatsApp) -->
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Implementación y Activación UFW" />
-  <meta property="og:description" content="Portafolio Rafael M.Pérez | Sysadmin Junior" />
-  <meta property="og:image" content="https://rafaelmperez.github.io/assets/img/vistapreliminarufw.jpg" />
-  <meta property="og:url" content="https://rafaelmperez.github.io/activacionufw.html" />
-  <meta property="og:locale" content="es_ES" />
-  <meta property="og:image" content="https://rafaelmperez.github.io/assets/img/vistapreliminarufw.jpg" />
-  <meta property="og:image:type" content="image/webp" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-<body>
-  <!-- Aquí va el contenido de tu página -->
-</body>
-</html>
-
-
-<!-- Google Fonts optimizado -->
-<link rel="preload" href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap" as="style">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap" media="print" onload="this.media='all'">
-
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-
-<!-- TailwindCSS -->
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-  tailwind.config = {
-    theme: { ... }
-  }
-</script>
-
-
-</head>
-
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-  tailwind.config = {
-    theme: {
-      extend: {
-        colors: {
-          'nav-bg': '#000000',          // fondo negro
-          'nav-text': 'rgb(255, 204, 0)', // texto amarillo vibrante
-          'nav-hover': '#FFB800'        // color hover amarillo más oscuro
-        }
-      }
-    }
-  }
-</script>
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"/>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Instalación de IA local con Ollama | Rafael Moreno Pérez">
+<meta property="og:description" content="Instalación y prueba de un modelo de lenguaje local con Ollama en Linux.">
+<meta property="og:url" content="https://rafaelmperez.com/ialocal.html">
+<meta property="og:site_name" content="Rafael Moreno Pérez">
+<meta property="og:image" content="https://rafaelmperez.com/social/ialocal-v1.jpg">
+<meta property="og:image:secure_url" content="https://rafaelmperez.com/social/ialocal-v1.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rafael Moreno Pérez · Instalación de IA local con Ollama">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Instalación de IA local con Ollama | Rafael Moreno Pérez">
+<meta name="twitter:description" content="Instalación y prueba de un modelo de lenguaje local con Ollama en Linux.">
+<meta name="twitter:image" content="https://rafaelmperez.com/social/ialocal-v1.jpg">
+<meta name="twitter:image:alt" content="Rafael Moreno Pérez · Instalación de IA local con Ollama">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instalación de IA local con Ollama | Rafael Moreno Pérez</title>
+<meta name="description" content="Instalación y prueba de un modelo de lenguaje local con Ollama en Linux."><link rel="canonical" href="https://rafaelmperez.com/ialocal.html">
 
 
 
-<body class="bg-gray-100 text-gray-800 font-sans">
+<link rel="icon" href="favicon.png"><link rel="stylesheet" href="assets/css/tailwind.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap">
+</head><body class="bg-gray-100 text-gray-800 font-sans">
 
   <!-- Header -->
 <header class="p-6 shadow-lg font-montserrat bg-black text-yellow-400">
   <div class="max-w-6xl mx-auto flex items-center justify-between">
     <!-- Título -->
     <h1 class="text-2xl font-bold">
-      Portafolio Rafael M.Pérez | Sysadmin Junior
+      <a href="index.html">Rafael Moreno Pérez · Sistemas</a>
     </h1>
 
     <!-- Imagen pequeña a la derecha -->
@@ -89,9 +52,7 @@
 
   <!-- Logo insertado -->
 <div class="flex justify-center mb-6">
-  <img src="https://rafaelmperez.github.io/assets/img/logoialocal.jpg" 
-       alt="Logo UFW" 
-       style="width: 50%; max-width: 800px; height: auto; display: block; margin: 0 auto 1.5rem;">
+  <img src="assets/img/logoialocal.jpg" alt="IA local con Ollama" style="width: 50%; max-width: 800px; height: auto; display: block; margin: 0 auto 1.5rem;">
 </div>
 
 <!-- 📑 Índice del proyecto (navegador horizontal) -->
@@ -126,16 +87,15 @@
 
 
 <!-- Sección Tecnologías -->
-<h3 id="tecnologias utilizadas" class="text-xl font-semibold mt-8 mb-4 font-montserrat scroll-mt-24">
-</h3>
+<span id="tecnologias utilizadas" class="block scroll-mt-24"></span>
 <h3 class="text-xl font-semibold mt-8 mb-4 font-montserrat">Tecnologías utilizadas:</h3>
 
 <!-- Logos en fila arriba -->
 <div class="flex gap-4 mb-4">
-  <img src="https://rafaelmperez.github.io/assets/img/tecnologiaubuntu.jpg" alt="Ubuntu" class="w-12 h-12">
-  <img src="https://rafaelmperez.github.io/assets/img/bash.jpg" alt="Bash" class="w-12 h-12">
-  <img src="https://rafaelmperez.github.io/assets/icons/ollama.png" alt="Ollama" class="w-12 h-12">
-  <img src="https://rafaelmperez.github.io/assets/icons/mistralai.png" alt="Mistral AI" class="w-12 h-12">
+  <img src="assets/img/tecnologiaubuntu.jpg" alt="Ubuntu" class="w-12 h-12">
+  <img src="assets/img/bash.jpg" alt="Bash" class="w-12 h-12">
+  <img src="assets/icons/ollama.png" alt="Ollama" class="w-12 h-12">
+  <img src="assets/icons/mistralai.png" alt="Mistral AI" class="w-12 h-12">
 </div>
 
 <ul class="list-disc list-inside text-black">
@@ -143,20 +103,12 @@
 </ul>
 
 
-<ul class="list-disc list-inside text-black">
 <ul>
   <li><strong>Linux (Ubuntu 24.04 LTS)</strong> Sistema operativo utilizado para ejecutar la IA local.</li>
   <li><strong>Ollama</strong> Plataforma que permite la ejecución de modelos de lenguaje directamente desde la terminal.</li>
   <li><strong>Mistral</strong> Modelo de lenguaje instalado localmente para generar documentación técnica automatizada.</li>
   <li><strong>Bash</strong> Shell utilizada para instalar, configurar y ejecutar comandos relacionados con Ollama y Mistral.</li>
-</ul>
-
-<!-- Sección Pasos -->
-<h3 id="pasos realizados" class="text-xl font-semibold mt-8 mb-4 font-montserrat scroll-mt-24">
-</h3>
-<h3 class="text-xl font-semibold mt-8 mb-4 font-montserrat">Pasos realizados:</h3>
-
-<ol class="list-decimal text-black space-y-8">
+</ul><span id="pasos realizados" class="block scroll-mt-24"></span><h3 class="text-xl font-semibold mt-8 mb-4 font-montserrat">Pasos realizados:</h3><ol class="list-decimal text-black space-y-8">
   <li>
     <p class="mb-2"><strong>Instalación de curl:</strong></p>
     <p class="text-black mb-6">
@@ -167,7 +119,7 @@
 
   <li>
     <p class="mb-2"><strong>Instalación de Ollama:</strong></p>
-    <img src="https://rafaelmperez.github.io/assets/img/ialocal1.jpg" alt="Ejecución del modelo Mistral" style="width:100%; max-width:600px;" class="rounded-lg shadow-md">
+    <img src="assets/img/ialocal1.jpg" alt="Ejecución del modelo Mistral" style="width:100%; max-width:600px;" class="rounded-lg shadow-md">
     <p class="text-black mb-6">
       Se ejecutó el script de instalación de <strong>Ollama</strong> con el siguiente comando:
       <code class="bg-gray-200 px-1 rounded">curl -fsSL https://ollama.com/install.sh | sh</code>. Este paso configura el entorno para ejecutar modelos de lenguaje localmente desde la terminal.
@@ -184,7 +136,7 @@
 
   <li>
     <p class="mb-2"><strong>Ejecución del modelo Mistral:</strong></p>
-    <img src="https://rafaelmperez.github.io/assets/img/ialocal2.jpg" alt="Ejecución del modelo Mistral" style="width:100%; max-width:600px;" class="rounded-lg shadow-md">
+    <img src="assets/img/ialocal2.jpg" alt="Ejecución del modelo Mistral" style="width:100%; max-width:600px;" class="rounded-lg shadow-md">
     <p class="text-black mb-6">
       Finalmente, se ejecutó el modelo con 
       <code class="bg-gray-200 px-1 rounded">ollama run mistral</code>, iniciando una sesión interactiva en la terminal para realizar pruebas de generación de contenido técnico.
@@ -211,44 +163,26 @@
       Se realizaron pruebas con escaneos reales (Nikto, testssl.sh), scripts defensivos (geo-block.sh) y preguntas técnicas sobre iptables. El asistente respondió con contenido estructurado, útil y coherente, demostrando su utilidad como herramienta de documentación y apoyo técnico local.
     </p>
   </li>
-</ol>
-
-
-
-
-
-
-
-<!-- Sección Conclusión -->
-<h3 id="conclusiones" class="text-xl font-semibold mt-8 mb-4 font-montserrat scroll-mt-24">
-</h3>
-<div class="p-4 sm:p-6 mt-16 mb-6 bg-white rounded-lg shadow-md">
+</ol><span id="conclusiones" class="block scroll-mt-24"></span><div class="p-4 sm:p-6 mt-16 mb-6 bg-white rounded-lg shadow-md">
   <h3 class="text-lg sm:text-xl font-semibold mt-6 mb-2 font-montserrat">
     Resultado y recomendaciones Finales:
   </h3>
-    <img src="https://rafaelmperez.github.io/assets/img/ialocal3.jpg" alt="Activar el firewall" style="width:100%; max-width:900px;" class="rounded-lg shadow-md">
+    <img src="assets/img/ialocal3.jpg" alt="Activar el firewall" style="width:100%; max-width:900px;" class="rounded-lg shadow-md">
 
   <p class="text-black mb-4 leading-relaxed text-sm sm:text-base">
     La instalación de Ollama en Ubuntu 24.04 LTS, junto con la ejecución del modelo Mistral desde la terminal, demuestra que es posible integrar inteligencia artificial local <strong>sin necesidad de GPU ni conexión a la nube.</strong> Este enfoque garantiza privacidad, control total del entorno y eficiencia operativa en sistemas ligeros.
   </p>
 
-  <ul class="list-disc list-inside mb-4 space-y-2 text-sm sm:text-base leading-relaxed">
-    <li>
+  <ul class="list-disc list-inside mb-4 space-y-2 text-sm sm:text-base leading-relaxed"><li>
       <strong>Validación visual:</strong> Se realizaron pruebas fotográficas que documentan la interacción con el modelo Mistral, incluyendo prompts técnicos y respuestas generadas en tiempo real desde la terminal.
-    </li>
-    <li>
+    </li><li>
       <strong>Generación eficiente:</strong> El modelo respondió con contenido estructurado, útil y coherente en temas como bastionado de sistemas, documentación de APIs y respuesta a incidentes.
-    </li>
-        <img src="https://rafaelmperez.github.io/assets/img/ialocal4.jpg" alt="Activar el firewall" style="width:100%; max-width:900px;" class="rounded-lg shadow-md">
-
-    <li>
+    </li></ul><img src="assets/img/ialocal4.jpg" alt="Activar el firewall" style="width:100%; max-width:900px;" class="rounded-lg shadow-md"><ul class="list-disc list-inside mb-4 space-y-2 text-sm sm:text-base leading-relaxed"><li>
 
       <strong>Entorno autónomo:</strong> Todo el proceso se ejecutó sin conexión externa, lo que refuerza la viabilidad de soluciones IA locales en contextos donde la soberanía de datos es prioritaria.
-    </li>
-    <li>
+    </li><li>
       <strong>Aplicaciones futuras:</strong> Este entorno puede escalarse para generar documentación técnica automatizada, asistir en tareas de redacción especializada o integrarse en flujos de trabajo DevSecOps.
-    </li>
-  </ul>
+    </li></ul>
 
   <p class="text-black leading-relaxed text-sm sm:text-base">
     La combinación de Ollama y Mistral en un entorno Linux moderno representa una solución práctica y sostenible para profesionales que buscan incorporar inteligencia artificial sin depender de servicios externos. Las pruebas realizadas confirman que este enfoque es funcional, seguro y adaptable a múltiples escenarios técnicos.
@@ -258,23 +192,11 @@
   <strong>📌Nota de privacidad y control:</strong> A diferencia de muchas soluciones de IA propietarias que operan en la nube y responden a intereses comerciales, el enfoque local con Ollama y Mistral garantiza un entorno controlado, privado y autónomo. <strong>Las IA no son inherentemente seguras; su seguridad depende de cómo y dónde se ejecutan</strong>. Por ello, es fundamental evaluar cada herramienta antes de compartir información sensible, especialmente cuando se trata de modelos gestionados por terceros.
 </p>
 
-</div>
-
-
-
-
-</div>
-
-
-
-<div class="flex items-center">
-  <a href="" class="text-sm flex items-center ml-auto text-black">
+</div><div class="flex items-center">
+  <a href="proyectogeoip.html" class="text-sm flex items-center ml-auto text-black">
     Siguiente práctica técnica <span class="ml-1">→</span>
   </a>
-</div>
-
-
-  </main>
+</div></main>
   
 
  <footer class="text-center py-6 mt-16 font-montserrat" style="background-color: #000; color: rgb(255, 204, 0);">
@@ -282,5 +204,5 @@
 </footer>
 
 
-</body>
-</html>
+
+</body></html>

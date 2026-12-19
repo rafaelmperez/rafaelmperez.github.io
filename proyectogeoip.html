@@ -1,76 +1,39 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Implementación y activación de firewall dinámico con GeoIP en sistemas Linux. Proyecto de ciberseguridad con Ubuntu, Parrot OS, Bash, OpenSSH y más. Portafolio de Rafael M. Pérez, Sysadmin Junior.">
-  <title> Firewall dinámico con GeoIP | Portafolio Rafael M.Pérez | Sysadmin Junior</title>
-
-  <!-- Estilos y recursos -->
-  <link rel="stylesheet" href="assets/css/tailwind.min.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-  <link rel="icon" href="favicon.png" type="image/x-icon">
-</head>
-  
-   <!-- ✅ Open Graph (Facebook, LinkedIn, WhatsApp) -->
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Firewall dinámico con GeoIP" />
-  <meta property="og:description" content="Portafolio Rafael M.Pérez | Sysadmin Junior" />
-  <meta property="og:image" content="https://rafaelmperez.com/assets/img/vistapreliminarufw.v1.webp" />
-  <meta property="og:url" content="https://rafaelmperez.com/activacionufw.html" />
-  <meta property="og:locale" content="es_ES" />
-  <meta property="og:image" content="https://rafaelmperez.com/assets/img/vistapreliminarufw.v1.webp" />
-  <meta property="og:image:type" content="image/webp" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-<body>
-  <!-- Aquí va el contenido de tu página -->
-</body>
-</html>
-
-
-<!-- Google Fonts optimizado -->
-<link rel="preload" href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap" as="style">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap" media="print" onload="this.media='all'">
-
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-
-<!-- TailwindCSS -->
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-  tailwind.config = {
-    theme: { ... }
-  }
-</script>
-
-
-</head>
-
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-  tailwind.config = {
-    theme: {
-      extend: {
-        colors: {
-          'nav-bg': '#000000',          // fondo negro
-          'nav-text': 'rgb(255, 204, 0)', // texto amarillo vibrante
-          'nav-hover': '#FFB800'        // color hover amarillo más oscuro
-        }
-      }
-    }
-  }
-</script>
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"/>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Práctica de filtrado con GeoIP | Rafael Moreno Pérez">
+<meta property="og:description" content="Implementación y activación de firewall dinámico con GeoIP en sistemas Linux. Proyecto de ciberseguridad con Ubuntu, Parrot OS, Bash, OpenSSH y más. Portafolio de Rafael…">
+<meta property="og:url" content="https://rafaelmperez.com/proyectogeoip.html">
+<meta property="og:site_name" content="Rafael Moreno Pérez">
+<meta property="og:image" content="https://rafaelmperez.com/social/proyectogeoip-v1.jpg">
+<meta property="og:image:secure_url" content="https://rafaelmperez.com/social/proyectogeoip-v1.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rafael Moreno Pérez · Práctica de filtrado con GeoIP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Práctica de filtrado con GeoIP | Rafael Moreno Pérez">
+<meta name="twitter:description" content="Implementación y activación de firewall dinámico con GeoIP en sistemas Linux. Proyecto de ciberseguridad con Ubuntu, Parrot OS, Bash, OpenSSH y más. Portafolio de Rafael…">
+<meta name="twitter:image" content="https://rafaelmperez.com/social/proyectogeoip-v1.jpg">
+<meta name="twitter:image:alt" content="Rafael Moreno Pérez · Práctica de filtrado con GeoIP">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Práctica de filtrado con GeoIP | Rafael Moreno Pérez</title>
+<meta name="description" content="Implementación y activación de firewall dinámico con GeoIP en sistemas Linux. Proyecto de ciberseguridad con Ubuntu, Parrot OS, Bash, OpenSSH y más. Portafolio de Rafael M. Pérez, Sysadmin Junior."><link rel="canonical" href="https://rafaelmperez.com/proyectogeoip.html">
 
 
 
-<body class="bg-gray-100 text-gray-800 font-sans">
+<link rel="icon" href="favicon.png"><link rel="stylesheet" href="assets/css/tailwind.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap">
+</head><body class="bg-gray-100 text-gray-800 font-sans">
 
   <!-- Header -->
 <header class="p-6 shadow-lg font-montserrat bg-black text-yellow-400">
   <div class="max-w-6xl mx-auto flex items-center justify-between">
     <!-- Título -->
     <h1 class="text-2xl font-bold">
-      Portafolio Rafael M.Pérez | Sysadmin Junior
+      <a href="index.html">Rafael Moreno Pérez · Sistemas</a>
     </h1>
 
     <!-- Imagen pequeña a la derecha -->
@@ -89,9 +52,7 @@
 
   <!-- Logo insertado -->
 <div class="flex justify-center mb-6">
-  <img src="https://rafaelmperez.com/assets/img/geoipbanner.jpg" 
-       alt="Logo UFW" 
-       style="width: 50%; max-width: 800px; height: auto; display: block; margin: 0 auto 1.5rem;">
+  <img src="assets/img/geoipbanner.jpg" alt="Logo UFW" style="width: 50%; max-width: 800px; height: auto; display: block; margin: 0 auto 1.5rem;">
 </div>
 
 <!-- 📑 Índice del proyecto (navegador horizontal) -->
@@ -119,12 +80,10 @@
 <!-- Sección Desafío -->
 <h3 id="desafio" class="text-xl font-semibold mt-8 mb-4 font-montserrat">Desafío:</h3>
 
-<ul class="list-disc list-inside text-black mb-6">
-
 <div class="text-black mb-6">
 <div class="text-black mb-6">
   <p style="margin-bottom: 1rem;">
-<div class="descripcion-proyecto">
+</p><div class="descripcion-proyecto">
   <p>
     El principal reto consistía en diseñar un sistema defensivo capaz de reaccionar ante intentos de acceso no autorizados, bloqueando IPs agresivas en tiempo real sin depender de soluciones externas ni afectar la disponibilidad del servicio SSH.
   </p>
@@ -142,14 +101,13 @@
 
 
 <!-- Sección Tecnologías -->
-<h3 id="tecnologias utilizadas" class="text-xl font-semibold mt-8 mb-4 font-montserrat scroll-mt-24">
-</h3>
+<span id="tecnologias utilizadas" class="block scroll-mt-24"></span>
 <h3 class="text-xl font-semibold mt-8 mb-4 font-montserrat">Tecnologías utilizadas:</h3>
 
 <!-- Logos en fila arriba -->
 <div class="flex gap-4 mb-4">
-  <img src="https://rafaelmperez.com/assets/img/tecnologiaubuntu.jpg" alt="Ubuntu" class="w-12 h-12">
-  <img src="https://rafaelmperez.com/assets/img/bash.jpg" alt="Bash" class="w-12 h-12">
+  <img src="assets/img/tecnologiaubuntu.jpg" alt="Ubuntu" class="w-12 h-12">
+  <img src="assets/img/bash.jpg" alt="Bash" class="w-12 h-12">
   
 </div>
 
@@ -173,8 +131,7 @@
 
   
 <!-- Sección Pasos -->
-<h3 id="pasos realizados" class="text-xl font-semibold mt-8 mb-4 font-montserrat scroll-mt-24">
-</h3>
+<span id="pasos realizados" class="block scroll-mt-24"></span>
 <h3 class="text-xl font-semibold mt-8 mb-4 font-montserrat">Pasos realizados:</h3>
 <ol class="list-decimal text-black space-y-8">
   <li>
@@ -189,48 +146,23 @@
       <p style="margin-bottom: 1.5rem;">
         El objetivo de esta fase es establecer un punto de partida claro y documentado para aplicar medidas defensivas. Se busca capturar el estado original del sistema, identificar carencias básicas y preparar el entorno para la implementación progresiva de un firewall reactivo con geolocalización.
       </p>
-<img src="https://rafaelmperez.com/assets/img/geoip1.jpg" alt="Estado inicial sin reglas de firewall" style="width: 92%; max-width: 600px;" class="preview-img">
+<img src="assets/img/geoip1.jpg" alt="Estado inicial sin reglas de firewall" style="width: 92%; max-width: 600px;" class="preview-img">
     </div>
   </li>
 
   <li>
     <div class="text-black mb-6">
       <p><strong>Fase 1: Instalación de herramientas</strong></p>
-      <ul>
-        <li>Creación del entorno de trabajo:</li>
-        <pre>mkdir -p ~/proyectos/geo-firewall</pre> 
-        <pre>cd ~/proyectos/geo-firewall</pre>
-        <li>Actualización del sistema:</li>
-        <pre>sudo apt update -y</pre> 
-        <pre>sudo apt upgrade -y</pre>
-        <li>Instalación de <code>geoip-bin</code> para consultas locales:</li>
-        <pre>sudo apt install geoip-bin</pre>
-        <li>Prueba de geolocalización:</li>
-        <pre>geoiplookup 8.8.8.8</pre>
-        <li>Verificación de intentos SSH en <code>/var/log/auth.log</code></li>
-        <li>Creación y edición del script <code>geo-block.sh</code> con lógica de detección y bloqueo</li>
-        <li>Asignación de permisos de ejecución:</li>
-        <pre>chmod +x geo-block.sh</pre>
-      </ul>
-      <img src="https://rafaelmperez.com/assets/img/geoip2.jpg" alt="Edición del script geo-block.sh" style="width: 92%; max-width: 600px;" class="preview-img">
+      <ul><li>Creación del entorno de trabajo:</li></ul><pre>mkdir -p ~/proyectos/geo-firewall</pre><pre>cd ~/proyectos/geo-firewall</pre><ul><li>Actualización del sistema:</li></ul><pre>sudo apt update -y</pre><pre>sudo apt upgrade -y</pre><ul><li>Instalación de <code>geoip-bin</code> para consultas locales:</li></ul><pre>sudo apt install geoip-bin</pre><ul><li>Prueba de geolocalización:</li></ul><pre>geoiplookup 8.8.8.8</pre><ul><li>Verificación de intentos SSH en <code>/var/log/auth.log</code></li><li>Creación y edición del script <code>geo-block.sh</code> con lógica de detección y bloqueo</li><li>Asignación de permisos de ejecución:</li></ul><pre>chmod +x geo-block.sh</pre>
+      <img src="assets/img/geoip2.jpg" alt="Edición del script geo-block.sh" style="width: 92%; max-width: 600px;" class="preview-img">
     </div>
   </li>
 
   <li>
     <div class="text-black mb-6">
       <p><strong>Fase 2: Ejecución y pruebas</strong></p>
-      <ul>
-        <li>Simulación de intentos fallidos desde IP local</li>
-        <li>Ejecución del script:</li>
-        <pre>sudo ./geo-block.sh</pre>
-        <li>Verificación de bloqueos en <code>iptables -L</code> y <code>logs/blocked.log</code></li>
-        <li>Visualización de los últimos registros:</li>
-        <pre>tail -n 5 logs/blocked.log</pre>
-        <li>Notificación local (opcional):</li>
-        <pre>notify-send "geoFirewall"</pre> 
-        <pre>"Blocked $IP from $COUNTRY"</pre>
-      </ul>
-      <img src="https://rafaelmperez.com/assets/img/geoip3.jpg" alt="Bloqueo de IPs y log generado" class="preview-img">
+      <ul><li>Simulación de intentos fallidos desde IP local</li><li>Ejecución del script:</li></ul><pre>sudo ./geo-block.sh</pre><ul><li>Verificación de bloqueos en <code>iptables -L</code> y <code>logs/blocked.log</code></li><li>Visualización de los últimos registros:</li></ul><pre>tail -n 5 logs/blocked.log</pre><ul><li>Notificación local (opcional):</li></ul><pre>notify-send "geoFirewall"</pre><pre>"Blocked $IP from $COUNTRY"</pre>
+      <img src="assets/img/geoip3.jpg" alt="Bloqueo de IPs y log generado" class="preview-img">
     </div>
   </li>
 
@@ -240,7 +172,7 @@
       <p style="margin-bottom: 1.5rem;">
         Se ha verificado que las reglas <code>DROP</code> se aplican correctamente en iptables, y que el log <code>blocked.log</code> contiene entradas con fecha, IP, país y motivo del bloqueo. Esto permite auditar el comportamiento del sistema y ajustar los umbrales si es necesario.
       </p>
-      <img src="https://rafaelmperez.com/assets/img/geoip4.jpg" alt="Log de IPs bloqueadas" class="preview-img">
+      <img src="assets/img/geoip4.jpg" alt="Log de IPs bloqueadas" class="preview-img">
     </div>
   </li>
 </ol>
@@ -251,7 +183,7 @@
 </div>
 
 <div class="text-black mb-6">
-  <h3 class="text-xl font-semibold mt-8 mb-4 font-montserrat">Resultado:</h3>
+  <h3 id="resultado" class="text-xl font-semibold mt-8 mb-4 font-montserrat">Resultado:</h3>
   
 
   <p style="margin-bottom: 1.5rem;">
@@ -274,8 +206,7 @@
   <h3 class="text-lg sm:text-xl font-semibold mt-6 mb-2 font-montserrat">
     Conclusiones y Recomendaciones Finales:
   </h3>
-  <h3 id="conclusiones" class="text-xl font-semibold mt-8 mb-4 font-montserrat scroll-mt-24">
-  </h3>
+  <span id="conclusiones" class="block scroll-mt-24"></span>
 
   <p class="text-black mb-4 leading-relaxed text-sm sm:text-base">
     El sistema ha evolucionado desde una configuración básica y expuesta a una solución defensiva automatizada capaz de bloquear IPs maliciosas en tiempo real. El script reactivo con GeoIP permite filtrar accesos por país y comportamiento, reforzando el servicio SSH sin depender de herramientas externas.
@@ -309,15 +240,13 @@
 
   
 <div class="flex items-center">
-  <a href="" class="text-sm flex items-center ml-auto text-black">
+  <a href="buenaspracticas.html" class="text-sm flex items-center ml-auto text-black">
     Siguiente práctica técnica <span class="ml-1">→</span>
   </a>
-  <h3 id="conclusiones" class="text-xl font-semibold mt-8 mb-4 font-montserrat scroll-mt-24">
-  </h3>
+  <span id="conclusiones" class="block scroll-mt-24"></span>
 </div>
-  </p>
-</div>
-  </main>
+  <p></p>
+</div></main>
   
 
  <footer class="text-center py-6 mt-16 font-montserrat" style="background-color: #000; color: rgb(255, 204, 0);">
@@ -325,5 +254,5 @@
 </footer>
 
 
-</body>
-</html>
+
+</body></html>

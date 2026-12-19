@@ -1,0 +1,314 @@
+{
+  "format": "portfolio-evidence-v1 (custom, not an ATS standard)",
+  "status": "R12",
+  "date": "2026-12-19",
+  "person": {
+    "name": "Rafael Moreno Pérez",
+    "url": "https://rafaelmperez.com",
+    "email": "rmp.blueteam@proton.me",
+    "github": "https://github.com/rafaelmperez"
+  },
+  "profiles": {
+    "es": {
+      "summary": "Busco un puesto junior en sistemas o soporte técnico. En REVEX France (2022–2025) resolví incidencias de Windows, Office 365 y red en soporte de primer nivel. Gestioné cuentas y permisos en Active Directory y colaboré con el segundo nivel en los casos complejos.",
+      "areas_of_interest": "Sistemas y ciberseguridad defensiva (perfiles de entrada), automatización, IA aplicada, proyectos digitales y formación técnica.",
+      "education_and_languages": "ASIR en curso · Google Cybersecurity · Cisco CCST Networking y Cybersecurity · Microsoft Azure Fundamentals (AZ-900). Español y francés fluido.",
+      "scope_note": "Los casos distinguen los ejercicios de laboratorio de los proyectos publicados.",
+      "evidence": [
+        {
+          "id": "lynis",
+          "skill": "Linux · bastionado",
+          "claim": "En mi laboratorio de Ubuntu 24.04 LTS, el índice Lynis pasó de 68 a 87 tras aplicar y revisar los cambios.",
+          "evidence_type": "Laboratorio documentado",
+          "source": "https://rafaelmperez.com/docs/Rafael_MPerez_Bastionado_Ubuntu24.04_Informe_Tecnico.pdf",
+          "production_source": "https://rafaelmperez.com/docs/Rafael_MPerez_Bastionado_Ubuntu24.04_Informe_Tecnico.pdf"
+        },
+        {
+          "id": "nmap",
+          "skill": "Python · Nmap",
+          "claim": "Automatización de escaneos autorizados, informes JSON/CSV y comparación entre ejecuciones.",
+          "evidence_type": "Repositorio público",
+          "source": "https://github.com/rafaelmperez/nmap-auto-scanner",
+          "production_source": "https://github.com/rafaelmperez/nmap-auto-scanner"
+        },
+        {
+          "id": "local",
+          "skill": "Bash · IA local",
+          "claim": "Flujo de trazabilidad y documentación con Gemma 2B, Markdown y Pandoc; revisión humana de las salidas.",
+          "evidence_type": "Proyecto propio descrito",
+          "source": "https://rafaelmperez.com/ialocal.html",
+          "production_source": "https://rafaelmperez.com/ialocal.html"
+        },
+        {
+          "id": "hshield",
+          "skill": "Detección y respuesta · H-SHIELD",
+          "claim": "Simulación de un entorno PYME; baseline, monitorización y respuesta proporcional.",
+          "evidence_type": "Laboratorio descrito",
+          "source": "index.html#hshield",
+          "production_source": "https://rafaelmperez.com/#hshield"
+        },
+        {
+          "id": "hh",
+          "skill": "Desarrollo digital · dirección creativa",
+          "claim": "Herrera Hoy: plataforma cultural pública con música, cine, arte, catálogo, atlas y reproductor.",
+          "evidence_type": "Proyecto publicado",
+          "source": "https://herrerahoy.es/",
+          "production_source": "https://herrerahoy.es/"
+        },
+        {
+          "id": "docencia",
+          "skill": "Docencia · factor humano",
+          "claim": "Seleccionado como formador para el programa IMPACT de Fundación GoodJobs en 2025.",
+          "evidence_type": "Declaración del autor",
+          "source": "index.html#docencia",
+          "production_source": "https://rafaelmperez.com/#docencia"
+        },
+        {
+          "id": "training-2025",
+          "skill": "Formación acreditada (2025)",
+          "claim": "159 horas en tres diplomas públicos: seguridad informática y firma digital (50 h); ciberseguridad, prevención, análisis y respuesta a incidentes (49 h); seguridad digital básica (60 h).",
+          "evidence_type": "Published course certificates",
+          "source": "https://rafaelmperez.com/docs/Diplomas_Publicos_final.pdf",
+          "production_source": "https://rafaelmperez.com/docs/Diplomas_Publicos_final.pdf"
+        }
+      ]
+    },
+    "fr": {
+      "summary": "Je recherche un poste junior en administration systèmes ou en assistance informatique. Chez REVEX France (2022–2025), j’ai assuré le support de premier niveau sur Windows, Office 365 et les réseaux. J’ai géré les comptes et les accès dans Active Directory et travaillé avec le support de niveau 2 sur les incidents complexes.",
+      "areas_of_interest": "Systèmes et cybersécurité défensive (postes débutants), automatisation, IA appliquée, projets numériques et formation technique.",
+      "education_and_languages": "ASIR en cours (administration des systèmes et réseaux en Espagne) · Google Cybersecurity · Cisco CCST Networking et Cybersecurity · Microsoft Azure Fundamentals (AZ-900). Espagnol et français courant.",
+      "scope_note": "Les études de cas distinguent les exercices en laboratoire des projets publiés.",
+      "evidence": [
+        {
+          "id": "lynis",
+          "skill": "Linux · durcissement",
+          "claim": "Dans mon laboratoire Ubuntu 24.04 LTS, l’indice Lynis est passé de 68 à 87 après application et vérification des changements.",
+          "evidence_type": "Laboratoire documenté",
+          "source": "https://rafaelmperez.com/docs/Rafael_MPerez_Bastionado_Ubuntu24.04_Informe_Tecnico.pdf",
+          "production_source": "https://rafaelmperez.com/docs/Rafael_MPerez_Bastionado_Ubuntu24.04_Informe_Tecnico.pdf"
+        },
+        {
+          "id": "nmap",
+          "skill": "Python · Nmap",
+          "claim": "Automatisation de scans autorisés, rapports JSON/CSV et comparaison des résultats.",
+          "evidence_type": "Dépôt public",
+          "source": "https://github.com/rafaelmperez/nmap-auto-scanner",
+          "production_source": "https://github.com/rafaelmperez/nmap-auto-scanner"
+        },
+        {
+          "id": "local",
+          "skill": "Bash · IA locale",
+          "claim": "Traçabilité et documentation avec Gemma 2B, Markdown et Pandoc ; révision humaine des résultats.",
+          "evidence_type": "Projet personnel décrit",
+          "source": "https://rafaelmperez.com/ialocal.html",
+          "production_source": "https://rafaelmperez.com/ialocal.html"
+        },
+        {
+          "id": "hshield",
+          "skill": "Détection et réponse · H-SHIELD",
+          "claim": "Simulation d’un environnement PME : configuration de référence, surveillance et réponse proportionnée.",
+          "evidence_type": "Laboratoire décrit",
+          "source": "index.html#hshield",
+          "production_source": "https://rafaelmperez.com/#hshield"
+        },
+        {
+          "id": "hh",
+          "skill": "Développement numérique · direction créative",
+          "claim": "Herrera Hoy : plateforme culturelle publique avec musique, cinéma, art, catalogue, atlas et lecteur.",
+          "evidence_type": "Projet publié",
+          "source": "https://herrerahoy.es/",
+          "production_source": "https://herrerahoy.es/"
+        },
+        {
+          "id": "docencia",
+          "skill": "Formation · facteur humain",
+          "claim": "Sélectionné comme formateur pour le programme IMPACT de la Fundación GoodJobs en 2025.",
+          "evidence_type": "Déclaration de l’auteur",
+          "source": "index.html#docencia",
+          "production_source": "https://rafaelmperez.com/#docencia"
+        },
+        {
+          "id": "training-2025",
+          "skill": "Formation attestée (2025)",
+          "claim": "159 heures dans trois attestations publiques : sécurité informatique et signature numérique (50 h) ; cybersécurité, prévention, analyse et réponse aux incidents (49 h) ; sécurité numérique de base (60 h).",
+          "evidence_type": "Published course certificates",
+          "source": "https://rafaelmperez.com/docs/Diplomas_Publicos_final.pdf",
+          "production_source": "https://rafaelmperez.com/docs/Diplomas_Publicos_final.pdf"
+        }
+      ]
+    },
+    "en": {
+      "summary": "I am looking for a junior systems administration or IT support role. At REVEX France (2022–2025), I provided first-line support for Windows, Office 365 and network issues. I managed accounts and permissions in Active Directory and worked with second-line support on complex incidents.",
+      "areas_of_interest": "Entry-level systems and defensive cybersecurity, automation, applied AI, digital projects and technical training.",
+      "education_and_languages": "ASIR in progress (network systems administration, Spain) · Google Cybersecurity · Cisco CCST Networking and Cybersecurity · Microsoft Azure Fundamentals (AZ-900). Spanish and fluent French.",
+      "scope_note": "The case studies distinguish lab exercises from published projects.",
+      "evidence": [
+        {
+          "id": "lynis",
+          "skill": "Linux · hardening",
+          "claim": "In my Ubuntu 24.04 LTS lab, the Lynis index rose from 68 to 87 after I applied and checked the changes.",
+          "evidence_type": "Documented lab",
+          "source": "https://rafaelmperez.com/docs/Rafael_MPerez_Bastionado_Ubuntu24.04_Informe_Tecnico.pdf",
+          "production_source": "https://rafaelmperez.com/docs/Rafael_MPerez_Bastionado_Ubuntu24.04_Informe_Tecnico.pdf"
+        },
+        {
+          "id": "nmap",
+          "skill": "Python · Nmap",
+          "claim": "Automation of authorised network scans, JSON/CSV reporting and comparison between runs.",
+          "evidence_type": "Public repository",
+          "source": "https://github.com/rafaelmperez/nmap-auto-scanner",
+          "production_source": "https://github.com/rafaelmperez/nmap-auto-scanner"
+        },
+        {
+          "id": "local",
+          "skill": "Bash · local AI",
+          "claim": "Traceability and documentation workflow with Gemma 2B, Markdown and Pandoc; human review of outputs.",
+          "evidence_type": "Described personal project",
+          "source": "https://rafaelmperez.com/ialocal.html",
+          "production_source": "https://rafaelmperez.com/ialocal.html"
+        },
+        {
+          "id": "hshield",
+          "skill": "Detection and response · H-SHIELD",
+          "claim": "SME environment simulation: secure baseline, monitoring and proportionate response.",
+          "evidence_type": "Described lab",
+          "source": "index.html#hshield",
+          "production_source": "https://rafaelmperez.com/#hshield"
+        },
+        {
+          "id": "hh",
+          "skill": "Digital development · creative direction",
+          "claim": "Herrera Hoy: public cultural platform featuring music, film, art, catalogue, atlas and audio player.",
+          "evidence_type": "Published project",
+          "source": "https://herrerahoy.es/",
+          "production_source": "https://herrerahoy.es/"
+        },
+        {
+          "id": "docencia",
+          "skill": "Teaching · human factors",
+          "claim": "Selected as a trainer for Fundación GoodJobs’ IMPACT programme in 2025.",
+          "evidence_type": "Author-reported",
+          "source": "index.html#docencia",
+          "production_source": "https://rafaelmperez.com/#docencia"
+        },
+        {
+          "id": "training-2025",
+          "skill": "Documented training (2025)",
+          "claim": "159 hours across three public course certificates: IT security and digital signatures (50 h); cybersecurity, incident prevention, analysis and response (49 h); basic digital security (60 h).",
+          "evidence_type": "Published course certificates",
+          "source": "https://rafaelmperez.com/docs/Diplomas_Publicos_final.pdf",
+          "production_source": "https://rafaelmperez.com/docs/Diplomas_Publicos_final.pdf"
+        }
+      ]
+    }
+  },
+  "role_routes": [
+    {
+      "label": "Sistemas y seguridad",
+      "url": "encaje-sistemas.html",
+      "scope": "Perfiles de entrada en sistemas, soporte técnico, operaciones y seguridad defensiva. Los ejercicios de laboratorio incluyen auditoría, detección de cambios y documentación.",
+      "cases": [
+        "casos/bastionado.html",
+        "casos/h-shield.html",
+        "casos/nmap.html",
+        "casos/geoip.html"
+      ]
+    },
+    {
+      "label": "IA y automatización",
+      "url": "encaje-ia.html",
+      "scope": "Automatización, integración de IA aplicada y proyectos técnicos. Trabajo con modelos locales y APIs para generar documentación y automatizar tareas.",
+      "cases": [
+        "casos/automatizacion.html",
+        "casos/gmail.html",
+        "casos/tts.html",
+        "casos/herrera-hoy.html"
+      ]
+    },
+    {
+      "label": "Producto digital y cultura",
+      "url": "encaje-producto.html",
+      "scope": "Equipos de producto digital, innovación y producción creativa. Herrera Hoy es un proyecto independiente, no un encargo empresarial.",
+      "cases": [
+        "casos/herrera-hoy.html",
+        "casos/automatizacion.html",
+        "casos/tts.html",
+        "casos/upgrademe.html"
+      ]
+    },
+    {
+      "label": "Formación y comunicación",
+      "url": "encaje-formacion.html",
+      "scope": "Formación técnica, comunicación y equipos internacionales. En 2025 fui seleccionado como formador para el programa IMPACT de Fundación GoodJobs.",
+      "cases": [
+        "casos/docencia.html",
+        "casos/upgrademe.html",
+        "casos/bastionado.html",
+        "casos/automatizacion.html"
+      ]
+    }
+  ],
+  "evidence_register": "evidencias.html",
+  "case_pages": [
+    {
+      "title": "Firewall dinámico con GeoIP.",
+      "description": "Análisis de intentos fallidos de SSH y reglas dinámicas de filtrado. El país de origen es un criterio de filtrado, no una prueba de ataque.",
+      "evidence_type": "07 / Laboratorio documentado",
+      "url": "casos/geoip.html"
+    },
+    {
+      "title": "De la terminal al informe.",
+      "description": "Pipeline modular para registrar sesiones, generar explicaciones y producir documentación técnica reproducible, con un modelo de lenguaje local.",
+      "evidence_type": "03 / Automatización e IA local",
+      "url": "casos/automatizacion.html"
+    },
+    {
+      "title": "Gmail Auto-Responder.",
+      "description": "Automatización de respuestas con OAuth 2.0, servicio systemd y control de duplicados.",
+      "evidence_type": "09 / Repositorio público",
+      "url": "casos/gmail.html"
+    },
+    {
+      "title": "H-SHIELD.",
+      "description": "Ejercicio de responsabilidad defensiva: reducir superficie de ataque, detectar desviaciones y responder con criterio proporcional.",
+      "evidence_type": "04 / Simulación de entorno PYME",
+      "url": "casos/h-shield.html"
+    },
+    {
+      "title": "Nmap Auto Scanner.",
+      "description": "Automatización de escaneos autorizados y comparación entre ejecuciones para detectar cambios en servicios de red.",
+      "evidence_type": "05 / Repositorio público",
+      "url": "casos/nmap.html"
+    },
+    {
+      "title": "UpgradeMe.",
+      "description": "Reflexiones sobre seguridad defensiva, riesgo digital y factor humano.",
+      "evidence_type": "10 / Publicación independiente",
+      "url": "casos/upgrademe.html"
+    },
+    {
+      "title": "Compartir lo que aprendo.",
+      "description": "Fundación GoodJobs · Programa IMPACT. Seleccionado como formador para contenidos de sistemas, automatización y ciberseguridad defensiva.",
+      "evidence_type": "06 / Formación · 2025",
+      "url": "casos/docencia.html"
+    },
+    {
+      "title": "Bastionado de Ubuntu 24.04.",
+      "description": "Auditoría, endurecimiento por capas y validación de cambios en un sistema Linux.",
+      "evidence_type": "02 / Laboratorio documentado",
+      "url": "casos/bastionado.html"
+    },
+    {
+      "title": "Python TTS.",
+      "description": "Interfaz CLI de síntesis de voz mediante APIs, configuración de entorno y registro de actividad.",
+      "evidence_type": "08 / Repositorio público",
+      "url": "casos/tts.html"
+    },
+    {
+      "title": "Herrera Hoy.",
+      "description": "Un universo artístico y cultural que reúne música, cine pictórico, arte, memoria de los pueblos y una plataforma web multilingüe. Una iniciativa propia que conecta tecnología, identidad y comunicación.",
+      "evidence_type": "01 / Proyecto independiente publicado",
+      "url": "casos/herrera-hoy.html"
+    }
+  ]
+}

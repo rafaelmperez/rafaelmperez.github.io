@@ -1,0 +1,39 @@
+Rafael Moreno Pérez
+https://rafaelmperez.com/
+rmp.blueteam@proton.me
+
+Busco un puesto junior en sistemas o soporte técnico. En REVEX France (2022–2025) resolví incidencias de Windows, Office 365 y red en soporte de primer nivel. Gestioné cuentas y permisos en Active Directory y colaboré con el segundo nivel en los casos complejos.
+
+Sistemas y ciberseguridad defensiva (perfiles de entrada), automatización, IA aplicada, proyectos digitales y formación técnica.
+
+ASIR en curso · Google Cybersecurity · Cisco CCST Networking y Cybersecurity · Microsoft Azure Fundamentals (AZ-900). Español y francés fluido.
+
+Linux · bastionado
+En mi laboratorio de Ubuntu 24.04 LTS, el índice Lynis pasó de 68 a 87 tras aplicar y revisar los cambios.
+https://rafaelmperez.com/docs/Rafael_MPerez_Bastionado_Ubuntu24.04_Informe_Tecnico.pdf
+
+Python · Nmap
+Automatización de escaneos autorizados, informes JSON/CSV y comparación entre ejecuciones.
+https://github.com/rafaelmperez/nmap-auto-scanner
+
+Bash · IA local
+Flujo de trazabilidad y documentación con Gemma 2B, Markdown y Pandoc; revisión humana de las salidas.
+https://rafaelmperez.com/ialocal.html
+
+Detección y respuesta · H-SHIELD
+Simulación de un entorno PYME; baseline, monitorización y respuesta proporcional.
+https://rafaelmperez.com/#hshield
+
+Desarrollo digital · dirección creativa
+Herrera Hoy: plataforma cultural pública con música, cine, arte, catálogo, atlas y reproductor.
+https://herrerahoy.es/
+
+Docencia · factor humano
+Seleccionado como formador para el programa IMPACT de Fundación GoodJobs en 2025.
+https://rafaelmperez.com/#docencia
+
+Formación acreditada (2025)
+159 horas en tres diplomas públicos: seguridad informática y firma digital (50 h); ciberseguridad, prevención, análisis y respuesta a incidentes (49 h); seguridad digital básica (60 h).
+https://rafaelmperez.com/docs/Diplomas_Publicos_final.pdf
+
+Los casos distinguen los ejercicios de laboratorio de los proyectos publicados.

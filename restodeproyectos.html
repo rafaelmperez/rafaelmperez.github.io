@@ -1,76 +1,39 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Implementación y activación de UFW en sistemas Linux. Proyecto de ciberseguridad con Ubuntu, Parrot OS, Bash, OpenSSH y más. Portafolio de Rafael M. Pérez, Sysadmin Junior.">
-  <title>Proyectos & Prácticas técnicas | Portafolio Rafael M.Pérez | Sysadmin Junior</title>
-
-  <!-- Estilos y recursos -->
-  <link rel="stylesheet" href="assets/css/tailwind.min.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-  <link rel="icon" href="favicon.png" type="image/x-icon">
-</head>
-  
-   <!-- ✅ Open Graph (Facebook, LinkedIn, WhatsApp) -->
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Implementación y Activación UFW" />
-  <meta property="og:description" content="Portafolio Rafael M.Pérez | Sysadmin Junior" />
-  <meta property="og:image" content="https://rafaelmperez.github.io/assets/img/vistapreliminarufw.jpg" />
-  <meta property="og:url" content="https://rafaelmperez.github.io/activacionufw.html" />
-  <meta property="og:locale" content="es_ES" />
-  <meta property="og:image" content="https://rafaelmperez.github.io/assets/img/vistapreliminarufw.jpg" />
-  <meta property="og:image:type" content="image/webp" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-<body>
-  <!-- Aquí va el contenido de tu página -->
-</body>
-</html>
-
-
-<!-- Google Fonts optimizado -->
-<link rel="preload" href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap" as="style">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap" media="print" onload="this.media='all'">
-
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-
-<!-- TailwindCSS -->
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-  tailwind.config = {
-    theme: { ... }
-  }
-</script>
-
-
-</head>
-
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-  tailwind.config = {
-    theme: {
-      extend: {
-        colors: {
-          'nav-bg': '#000000',          // fondo negro
-          'nav-text': 'rgb(255, 204, 0)', // texto amarillo vibrante
-          'nav-hover': '#FFB800'        // color hover amarillo más oscuro
-        }
-      }
-    }
-  }
-</script>
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"/>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Proyectos y prácticas técnicas | Rafael Moreno Pérez">
+<meta property="og:description" content="Selección de prácticas de sistemas y redes de Rafael Moreno Pérez.">
+<meta property="og:url" content="https://rafaelmperez.com/restodeproyectos.html">
+<meta property="og:site_name" content="Rafael Moreno Pérez">
+<meta property="og:image" content="https://rafaelmperez.com/social/restodeproyectos-v1.jpg">
+<meta property="og:image:secure_url" content="https://rafaelmperez.com/social/restodeproyectos-v1.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rafael Moreno Pérez · Proyectos y prácticas técnicas">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Proyectos y prácticas técnicas | Rafael Moreno Pérez">
+<meta name="twitter:description" content="Selección de prácticas de sistemas y redes de Rafael Moreno Pérez.">
+<meta name="twitter:image" content="https://rafaelmperez.com/social/restodeproyectos-v1.jpg">
+<meta name="twitter:image:alt" content="Rafael Moreno Pérez · Proyectos y prácticas técnicas">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proyectos y prácticas técnicas | Rafael Moreno Pérez</title>
+<meta name="description" content="Selección de prácticas de sistemas y redes de Rafael Moreno Pérez."><link rel="canonical" href="https://rafaelmperez.com/restodeproyectos.html">
 
 
 
-<body class="bg-gray-100 text-gray-800 font-sans">
+<link rel="icon" href="favicon.png"><link rel="stylesheet" href="assets/css/tailwind.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap">
+</head><body class="bg-gray-100 text-gray-800 font-sans">
 
   <!-- Header -->
 <header class="p-6 shadow-lg font-montserrat bg-black text-yellow-400">
   <div class="max-w-6xl mx-auto flex items-center justify-between">
     <!-- Título -->
     <h1 class="text-2xl font-bold">
-      Portafolio Rafael M.Pérez | Sysadmin Junior
+      <a href="index.html">Rafael Moreno Pérez · Sistemas</a>
     </h1>
 
     <!-- Imagen pequeña a la derecha -->
@@ -96,16 +59,16 @@
 
   <!-- CARD 1 -->
     <div class="card">
-      <img src="https://rafaelmperez.github.io/assets/img/Microproyecto1.jpg" alt="Implementación de Firewall con UFW">
+      <img src="assets/img/Microproyecto1.jpg" alt="Implementación de Firewall con UFW">
    
       <h3 style="font-size: 1em;"><i class="fas fa-shield-alt"></i> <strong>Implementación de Firewall con UFW</strong></h3>
       
       <strong>
-  <span style="color:#E95420;">Ubuntu</span> |
-  <span style="color:#00BFA5;">Parrot</span> |
-  <span style="color:#6C757D;">Bash</span> |
-  <span style="color:#28A745;">UFW</span> |
-  <span style="color:#007BFF;">SSH Connect</span>
+  <span style="color:#AD370D;">Ubuntu</span> |
+  <span style="color:#00675A;">Parrot</span> |
+  <span style="color:#535D66;">Bash</span> |
+  <span style="color:#176B2D;">UFW</span> |
+  <span style="color:#075AAF;">SSH Connect</span>
 </strong>
 
            
@@ -196,21 +159,21 @@ body {
 </style>
 
 <p>
-  <a href="https://rafaelmperez.github.io/activacionufw.html" target="_blank" class="sysadmin-badge">
+  <a href="activacionufw.html" target="_blank" class="sysadmin-badge">
    <strong>💻 Ver documentación técnica</strong>
   </a>
 </p>
       <div class="audio-proyecto" style="margin-top: 8px;">
         <p><strong>🎧 Versión en audio:</strong></p>
         <audio controls controlsList="nodownload noplaybackrate">
-          <source src="https://rafaelmperez.github.io/sounds/microproyecto1.aac" type="audio/mpeg">
+          <source src="sounds/microproyecto1.aac" type="audio/aac">
           Tu navegador no soporta el elemento de audio.
         </audio>
       </div>
     </div>
 
 <div class="card">
-  <img src="https://rafaelmperez.com/assets/img/proyectoonion.jpg" 
+  <img src="assets/img/proyectoonion.jpg" 
        alt="Previsualización Tor Hidden Service" class="proyecto-img">
 
   <h3 style="font-size: 1em;"><i class="fas fa-user-secret"></i><strong> Hidden Service en Tor (.onion) </strong></h3>
@@ -218,9 +181,9 @@ body {
   <strong>
     <span style="color:#7E4798;">Tor</span> |
     <span style="color:#D42029;">Apache</span> |
-    <span style="color:#A0C52F;">Raspberry Pi OS</span> |
-    <span style="color:#6C757D;">Nikto</span> |
-    <span style="color:#28A745;">Nmap</span>
+    <span style="color:#516713;">Raspberry Pi OS</span> |
+    <span style="color:#535D66;">Nikto</span> |
+    <span style="color:#176B2D;">Nmap</span>
   </strong>
 
   <div class="descripcion-proyecto">
@@ -243,7 +206,7 @@ body {
   <div class="audio-proyecto">
     <p><strong>🎧 Versión en audio:</strong></p>
     <audio controls controlsList="nodownload noplaybackrate">
-      <source src="https://rafaelmperez.com/sounds/proyectoonion.aac" type="audio/mpeg">
+      <source src="sounds/proyectoonion.aac" type="audio/aac">
       Tu navegador no soporta el elemento de audio.
     </audio>
   </div>
@@ -287,5 +250,3 @@ body {
 
 </body>
 </html>
-
-

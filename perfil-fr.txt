@@ -1,0 +1,39 @@
+Rafael Moreno Pérez
+https://rafaelmperez.com/
+rmp.blueteam@proton.me
+
+Je recherche un poste junior en administration systèmes ou en assistance informatique. Chez REVEX France (2022–2025), j’ai assuré le support de premier niveau sur Windows, Office 365 et les réseaux. J’ai géré les comptes et les accès dans Active Directory et travaillé avec le support de niveau 2 sur les incidents complexes.
+
+Systèmes et cybersécurité défensive (postes débutants), automatisation, IA appliquée, projets numériques et formation technique.
+
+ASIR en cours (administration des systèmes et réseaux en Espagne) · Google Cybersecurity · Cisco CCST Networking et Cybersecurity · Microsoft Azure Fundamentals (AZ-900). Espagnol et français courant.
+
+Linux · durcissement
+Dans mon laboratoire Ubuntu 24.04 LTS, l’indice Lynis est passé de 68 à 87 après application et vérification des changements.
+https://rafaelmperez.com/docs/Rafael_MPerez_Bastionado_Ubuntu24.04_Informe_Tecnico.pdf
+
+Python · Nmap
+Automatisation de scans autorisés, rapports JSON/CSV et comparaison des résultats.
+https://github.com/rafaelmperez/nmap-auto-scanner
+
+Bash · IA locale
+Traçabilité et documentation avec Gemma 2B, Markdown et Pandoc ; révision humaine des résultats.
+https://rafaelmperez.com/ialocal.html
+
+Détection et réponse · H-SHIELD
+Simulation d’un environnement PME : configuration de référence, surveillance et réponse proportionnée.
+https://rafaelmperez.com/#hshield
+
+Développement numérique · direction créative
+Herrera Hoy : plateforme culturelle publique avec musique, cinéma, art, catalogue, atlas et lecteur.
+https://herrerahoy.es/
+
+Formation · facteur humain
+Sélectionné comme formateur pour le programme IMPACT de la Fundación GoodJobs en 2025.
+https://rafaelmperez.com/#docencia
+
+Formation attestée (2025)
+159 heures dans trois attestations publiques : sécurité informatique et signature numérique (50 h) ; cybersécurité, prévention, analyse et réponse aux incidents (49 h) ; sécurité numérique de base (60 h).
+https://rafaelmperez.com/docs/Diplomas_Publicos_final.pdf
+
+Les études de cas distinguent les exercices en laboratoire des projets publiés.

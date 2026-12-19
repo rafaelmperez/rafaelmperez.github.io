@@ -1,0 +1,39 @@
+Rafael Moreno Pérez
+https://rafaelmperez.com/
+rmp.blueteam@proton.me
+
+I am looking for a junior systems administration or IT support role. At REVEX France (2022–2025), I provided first-line support for Windows, Office 365 and network issues. I managed accounts and permissions in Active Directory and worked with second-line support on complex incidents.
+
+Entry-level systems and defensive cybersecurity, automation, applied AI, digital projects and technical training.
+
+ASIR in progress (network systems administration, Spain) · Google Cybersecurity · Cisco CCST Networking and Cybersecurity · Microsoft Azure Fundamentals (AZ-900). Spanish and fluent French.
+
+Linux · hardening
+In my Ubuntu 24.04 LTS lab, the Lynis index rose from 68 to 87 after I applied and checked the changes.
+https://rafaelmperez.com/docs/Rafael_MPerez_Bastionado_Ubuntu24.04_Informe_Tecnico.pdf
+
+Python · Nmap
+Automation of authorised network scans, JSON/CSV reporting and comparison between runs.
+https://github.com/rafaelmperez/nmap-auto-scanner
+
+Bash · local AI
+Traceability and documentation workflow with Gemma 2B, Markdown and Pandoc; human review of outputs.
+https://rafaelmperez.com/ialocal.html
+
+Detection and response · H-SHIELD
+SME environment simulation: secure baseline, monitoring and proportionate response.
+https://rafaelmperez.com/#hshield
+
+Digital development · creative direction
+Herrera Hoy: public cultural platform featuring music, film, art, catalogue, atlas and audio player.
+https://herrerahoy.es/
+
+Teaching · human factors
+Selected as a trainer for Fundación GoodJobs’ IMPACT programme in 2025.
+https://rafaelmperez.com/#docencia
+
+Documented training (2025)
+159 hours across three public course certificates: IT security and digital signatures (50 h); cybersecurity, incident prevention, analysis and response (49 h); basic digital security (60 h).
+https://rafaelmperez.com/docs/Diplomas_Publicos_final.pdf
+
+The case studies distinguish lab exercises from published projects.

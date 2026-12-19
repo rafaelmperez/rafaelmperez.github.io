@@ -1,13 +1,27 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://rafaelmperez.com</loc>
-    <lastmod>2025-08-21</lastmod>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://rafaelmperez.com/fr/</loc>
-    <lastmod>2025-08-21</lastmod>
-    <priority>0.9</priority>
-  </url>
+<url><loc>https://rafaelmperez.com/activacionufw.html</loc></url>
+<url><loc>https://rafaelmperez.com/buenaspracticas.html</loc></url>
+<url><loc>https://rafaelmperez.com/casos/automatizacion.html</loc></url>
+<url><loc>https://rafaelmperez.com/casos/bastionado.html</loc></url>
+<url><loc>https://rafaelmperez.com/casos/docencia.html</loc></url>
+<url><loc>https://rafaelmperez.com/casos/geoip.html</loc></url>
+<url><loc>https://rafaelmperez.com/casos/gmail.html</loc></url>
+<url><loc>https://rafaelmperez.com/casos/h-shield.html</loc></url>
+<url><loc>https://rafaelmperez.com/casos/herrera-hoy.html</loc></url>
+<url><loc>https://rafaelmperez.com/casos/nmap.html</loc></url>
+<url><loc>https://rafaelmperez.com/casos/tts.html</loc></url>
+<url><loc>https://rafaelmperez.com/casos/upgrademe.html</loc></url>
+<url><loc>https://rafaelmperez.com/creditos.html</loc></url>
+<url><loc>https://rafaelmperez.com/encaje-formacion.html</loc></url>
+<url><loc>https://rafaelmperez.com/encaje-ia.html</loc></url>
+<url><loc>https://rafaelmperez.com/encaje-producto.html</loc></url>
+<url><loc>https://rafaelmperez.com/encaje-sistemas.html</loc></url>
+<url><loc>https://rafaelmperez.com/evidencias.html</loc></url>
+<url><loc>https://rafaelmperez.com/ialocal.html</loc></url>
+<url><loc>https://rafaelmperez.com/</loc></url>
+<url><loc>https://rafaelmperez.com/perfil-en.html</loc></url>
+<url><loc>https://rafaelmperez.com/perfil-es.html</loc></url>
+<url><loc>https://rafaelmperez.com/perfil-fr.html</loc></url>
+<url><loc>https://rafaelmperez.com/proyectogeoip.html</loc></url>
+<url><loc>https://rafaelmperez.com/restodeproyectos.html</loc></url>
 </urlset>

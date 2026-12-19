@@ -1,0 +1,10 @@
+/* Refinamiento localizado; conserva las hojas originales. */
+.art-lynis svg{display:block;flex:0 0 100%;width:100%;height:24px;max-width:96px;margin:2px auto 0}
+.art-lynis{gap:5px}.art-lynis span{font-size:clamp(20px,2vw,27px)}
+.navlinks a:focus-visible{outline:2px solid #994728;outline-offset:3px}
+@media(max-width:560px){.nav{flex-wrap:wrap;gap:6px;padding-block:10px}.navlinks{width:100%;flex-wrap:wrap;gap:8px 14px}.navlinks .langnav{display:inline-flex;align-items:center;min-height:32px}.navlinks a{min-height:32px;display:inline-flex;align-items:center}.navlinks .optional{display:none}.art-lynis svg{max-width:70px;height:20px}}
+@media(max-width:480px){header .navcv{display:none!important}}
+.direct{max-width:38rem;width:88%;margin:1rem auto;text-align:left}.direct summary{cursor:pointer;text-decoration:underline}.direct form{display:grid;gap:1rem;margin:1.2rem 0}.direct :is(input,textarea){display:block;width:100%;padding:.75rem;font:inherit;color:#142c2b;background:white;border:1px solid #85958e}.direct textarea{min-height:8rem}.direct button{justify-self:start;cursor:pointer}.contact .direct{width:100%;margin:1.75rem 0 0}.direct summary{padding:10px 0}.direct form{margin-top:8px}.direct label{display:block;margin-bottom:6px}.direct button{min-height:46px}.contact .direct :focus-visible{outline:3px solid #f3bb84;outline-offset:3px}
+html{scroll-padding-top:90px}body a,body button{font-variant-emoji:text}
+@media(max-width:740px){body header .navlinks .navcv{display:none!important}body header .navlinks{gap:4px;justify-content:space-between}body header .navlinks a{font-size:12px!important;display:inline-flex;align-items:center;min-height:39px}body header .navlinks .optional{display:none!important}body header .nav{gap:3px;padding-block:6px}body .hero9 .hero9-main h1{font-size:clamp(54px,15vw,80px)}html{scroll-padding-top:100px}}
+@media(max-width:360px){body header .navlinks a{font-size:11px!important}}

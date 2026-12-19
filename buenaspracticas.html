@@ -1,76 +1,39 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Buenas prácticas de bastionado en Linux. Proyecto de ciberseguridad con Ubuntu, Parrot OS, Bash, OpenSSH y más. Portafolio de Rafael M. Pérez, Sysadmin Junior.">
-  <title> Buenas prácticas de bastionado en Linux | Portafolio Rafael M.Pérez | Sysadmin Junior</title>
-
-  <!-- Estilos y recursos -->
-  <link rel="stylesheet" href="assets/css/tailwind.min.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-  <link rel="icon" href="favicon.png" type="image/x-icon">
-</head>
-  
-   <!-- ✅ Open Graph (Facebook, LinkedIn, WhatsApp) -->
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Firewall dinámico con GeoIP" />
-  <meta property="og:description" content="Portafolio Rafael M.Pérez | Sysadmin Junior" />
-  <meta property="og:image" content="https://rafaelmperez.com/assets/img/vistapreliminarufw.v1.webp" />
-  <meta property="og:url" content="https://rafaelmperez.com/activacionufw.html" />
-  <meta property="og:locale" content="es_ES" />
-  <meta property="og:image" content="https://rafaelmperez.com/assets/img/vistapreliminarufw.v1.webp" />
-  <meta property="og:image:type" content="image/webp" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-<body>
-  <!-- Aquí va el contenido de tu página -->
-</body>
-</html>
-
-
-<!-- Google Fonts optimizado -->
-<link rel="preload" href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap" as="style">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap" media="print" onload="this.media='all'">
-
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-
-<!-- TailwindCSS -->
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-  tailwind.config = {
-    theme: { ... }
-  }
-</script>
-
-
-</head>
-
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-  tailwind.config = {
-    theme: {
-      extend: {
-        colors: {
-          'nav-bg': '#000000',          // fondo negro
-          'nav-text': 'rgb(255, 204, 0)', // texto amarillo vibrante
-          'nav-hover': '#FFB800'        // color hover amarillo más oscuro
-        }
-      }
-    }
-  }
-</script>
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"/>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Buenas prácticas de bastionado en Linux | Rafael Moreno Pérez">
+<meta property="og:description" content="Buenas prácticas de bastionado en Linux. Proyecto de ciberseguridad con Ubuntu, Parrot OS, Bash, OpenSSH y más. Portafolio de Rafael M. Pérez, Sysadmin Junior.">
+<meta property="og:url" content="https://rafaelmperez.com/buenaspracticas.html">
+<meta property="og:site_name" content="Rafael Moreno Pérez">
+<meta property="og:image" content="https://rafaelmperez.com/social/buenaspracticas-v1.jpg">
+<meta property="og:image:secure_url" content="https://rafaelmperez.com/social/buenaspracticas-v1.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rafael Moreno Pérez · Buenas prácticas de bastionado en Linux">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Buenas prácticas de bastionado en Linux | Rafael Moreno Pérez">
+<meta name="twitter:description" content="Buenas prácticas de bastionado en Linux. Proyecto de ciberseguridad con Ubuntu, Parrot OS, Bash, OpenSSH y más. Portafolio de Rafael M. Pérez, Sysadmin Junior.">
+<meta name="twitter:image" content="https://rafaelmperez.com/social/buenaspracticas-v1.jpg">
+<meta name="twitter:image:alt" content="Rafael Moreno Pérez · Buenas prácticas de bastionado en Linux">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buenas prácticas de bastionado en Linux | Rafael Moreno Pérez</title>
+<meta name="description" content="Buenas prácticas de bastionado en Linux. Proyecto de ciberseguridad con Ubuntu, Parrot OS, Bash, OpenSSH y más. Portafolio de Rafael M. Pérez, Sysadmin Junior."><link rel="canonical" href="https://rafaelmperez.com/buenaspracticas.html">
 
 
 
-<body class="bg-gray-100 text-gray-800 font-sans">
+<link rel="icon" href="favicon.png"><link rel="stylesheet" href="assets/css/tailwind.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap">
+</head><body class="bg-gray-100 text-gray-800 font-sans">
 
   <!-- Header -->
 <header class="p-6 shadow-lg font-montserrat bg-black text-yellow-400">
   <div class="max-w-6xl mx-auto flex items-center justify-between">
     <!-- Título -->
     <h1 class="text-2xl font-bold">
-      Portafolio Rafael M.Pérez | Sysadmin Junior
+      <a href="index.html">Rafael Moreno Pérez · Sistemas</a>
     </h1>
 
     <!-- Imagen pequeña a la derecha -->
@@ -89,9 +52,7 @@
 
   <!-- Logo insertado -->
 <div class="flex justify-center mb-6">
-  <img src="https://rafaelmperez.com/assets/img/buenasbanner.jpg" 
-       alt="Logo UFW" 
-       style="width: 35%; max-width: 600px; height: auto; display: block; margin: 0 auto 1.5rem;">
+  <img src="assets/img/buenasbanner.jpg" alt="Logo UFW" style="width: 35%; max-width: 600px; height: auto; display: block; margin: 0 auto 1.5rem;">
 </div>
 
 <!-- 📑 Índice del proyecto (navegador horizontal) -->
@@ -119,12 +80,10 @@
 <!-- Sección Desafío -->
 <h3 id="desafio" class="text-xl font-semibold mt-8 mb-4 font-montserrat">Desafío:</h3>
 
-<ul class="list-disc list-inside text-black mb-6">
-
 <div class="text-black mb-6">
 <div class="text-black mb-6">
   <p style="margin-bottom: 1rem;">
-<div class="descripcion-proyecto">
+</p><div class="descripcion-proyecto">
   <p>
     El principal reto consistía en aplicar un conjunto de buenas prácticas defensivas sobre un sistema Linux recién instalado, sin depender de herramientas externas ni soluciones complejas, garantizando trazabilidad, integridad y control sobre cada medida aplicada.
   </p>
@@ -143,14 +102,13 @@
 
 
 <!-- Sección Tecnologías -->
-<h3 id="tecnologias utilizadas" class="text-xl font-semibold mt-8 mb-4 font-montserrat scroll-mt-24">
-</h3>
+<span id="tecnologias utilizadas" class="block scroll-mt-24"></span>
 <h3 class="text-xl font-semibold mt-8 mb-4 font-montserrat">Tecnologías utilizadas:</h3>
 
 <!-- Logos en fila arriba -->
 <div class="flex gap-4 mb-4">
-  <img src="https://rafaelmperez.com/assets/img/tecnologiaubuntu.jpg" alt="Ubuntu" class="w-12 h-12">
-  <img src="https://rafaelmperez.com/assets/img/bash.jpg" alt="Bash" class="w-12 h-12">
+  <img src="assets/img/tecnologiaubuntu.jpg" alt="Ubuntu" class="w-12 h-12">
+  <img src="assets/img/bash.jpg" alt="Bash" class="w-12 h-12">
   
 </div>
 
@@ -176,11 +134,9 @@
 
   
 <!-- Sección Pasos -->
-<h3 id="pasos realizados" class="text-xl font-semibold mt-8 mb-4 font-montserrat scroll-mt-24">
-</h3>
+<span id="pasos realizados" class="block scroll-mt-24"></span>
 <h3 class="text-xl font-semibold mt-8 mb-4 font-montserrat">Pasos realizados:</h3>
-<ol class="list-decimal text-black space-y-8">
-  <li>
+<ol class="list-decimal text-black space-y-8"><li>
   <div class="text-black mb-6">
     <p><strong>Fase 1: Bastionado del servicio SSH</strong></p>
     <p style="margin-bottom: 1.5rem;">
@@ -192,32 +148,13 @@
     <p style="margin-bottom: 1.5rem;">
       No se modifica la autenticación por contraseña en esta fase para evitar bloqueos en caso de pérdida de claves. Se prioriza una medida defensiva segura pero reversible, ideal para entornos en formación o auditoría.
     </p>
-    <img src="https://rafaelmperez.com/assets/img/buenas1.jpg" alt="Archivo sshd_config modificado" style="width: 92%; max-width: 600px;" class="preview-img">
-    <img src="https://rafaelmperez.com/assets/img/buenas2.jpg" alt="Intento de conexión como root bloqueado" style="width: 92%; max-width: 600px;" class="preview-img">
+    <img src="assets/img/buenas1.jpg" alt="Archivo sshd_config modificado" style="width: 92%; max-width: 600px;" class="preview-img">
+    <img src="assets/img/buenas2.jpg" alt="Intento de conexión como root bloqueado" style="width: 92%; max-width: 600px;" class="preview-img">
   </div>
-</li>
-
-
- <li>
+</li><li>
   <div class="text-black mb-6">
     <p><strong>Fase 2: Configuración del firewall con UFW</strong></p>
-    <ul>
-      <li>Instalación del firewall UFW:</li>
-      <pre>sudo apt install ufw</pre>
-
-      <li>Aplicación de política restrictiva por defecto:</li>
-      <pre>sudo ufw default deny incoming</pre>
-      <pre>sudo ufw default allow outgoing</pre>
-
-      <li>Permitir únicamente el acceso SSH:</li>
-      <pre>sudo ufw allow 22/tcp</pre>
-
-      <li>Activación del firewall:</li>
-      <pre>sudo ufw enable</pre>
-
-      <li>Verificación del estado y reglas activas:</li>
-      <pre>sudo ufw status verbose</pre>
-    </ul>
+    <ul><li>Instalación del firewall UFW:</li></ul><pre>sudo apt install ufw</pre><ul><li>Aplicación de política restrictiva por defecto:</li></ul><pre>sudo ufw default deny incoming</pre><pre>sudo ufw default allow outgoing</pre><ul><li>Permitir únicamente el acceso SSH:</li></ul><pre>sudo ufw allow 22/tcp</pre><ul><li>Activación del firewall:</li></ul><pre>sudo ufw enable</pre><ul><li>Verificación del estado y reglas activas:</li></ul><pre>sudo ufw status verbose</pre>
 
     <p style="margin-bottom: 1.5rem;">
       Esta fase establece una política de seguridad basada en el principio de mínima exposición. Se bloquea todo el tráfico entrante por defecto y se permite únicamente el acceso SSH, reforzando el control sobre los servicios accesibles desde el exterior.
@@ -227,32 +164,12 @@
       La configuración es sencilla, trazable y fácilmente replicable en otros entornos. UFW permite auditar las reglas activas y mantener una gestión clara del tráfico autorizado.
     </p>
 
-    <img src="https://rafaelmperez.com/assets/img/buenas3.jpg" alt="Estado del firewall UFW tras configuración" style="width: 92%; max-width: 600px;" class="preview-img">
+    <img src="assets/img/buenas3.jpg" alt="Estado del firewall UFW tras configuración" style="width: 92%; max-width: 600px;" class="preview-img">
   </div>
-</li>
-
-
-<li>
+</li><li>
   <div class="text-black mb-6">
     <p><strong>Fase 3: Activación de auditoría con auditd</strong></p>
-    <ul>
-      <li>Instalación del sistema de auditoría:</li>
-      <pre>sudo apt install auditd audispd-plugins</pre>
-
-      <li>Activación y habilitación del servicio:</li>
-      <pre>sudo systemctl enable auditd</pre>
-      <pre>sudo systemctl start auditd</pre>
-
-      <li>Verificación del estado del servicio:</li>
-      <pre>sudo systemctl status auditd</pre>
-
-      <li>Visualización de eventos registrados:</li>
-      <pre>sudo tail -n 10 /var/log/audit/audit.log</pre>
-
-      <li>Auditoría de accesos a archivos críticos (ejemplo):</li>
-      <pre>sudo auditctl -w /etc/passwd -p wa -k passwd-watch</pre>
-      <pre>sudo ausearch -k passwd-watch</pre>
-    </ul>
+    <ul><li>Instalación del sistema de auditoría:</li></ul><pre>sudo apt install auditd audispd-plugins</pre><ul><li>Activación y habilitación del servicio:</li></ul><pre>sudo systemctl enable auditd</pre><pre>sudo systemctl start auditd</pre><ul><li>Verificación del estado del servicio:</li></ul><pre>sudo systemctl status auditd</pre><ul><li>Visualización de eventos registrados:</li></ul><pre>sudo tail -n 10 /var/log/audit/audit.log</pre><ul><li>Auditoría de accesos a archivos críticos (ejemplo):</li></ul><pre>sudo auditctl -w /etc/passwd -p wa -k passwd-watch</pre><pre>sudo ausearch -k passwd-watch</pre>
 
     <p style="margin-bottom: 1.5rem;">
       Esta fase permite registrar eventos clave del sistema, como accesos, modificaciones y ejecuciones. La activación de <code>auditd</code> proporciona trazabilidad operativa y refuerza la capacidad de respuesta ante incidentes.
@@ -262,27 +179,12 @@
       Las reglas pueden personalizarse para auditar rutas sensibles, comandos críticos o acciones específicas. Los registros generados son estructurados y compatibles con herramientas de visualización como Grafana o ELK.
     </p>
 
-    <img src="https://rafaelmperez.com/assets/img/buenas4.jpg" alt="Activación del servicio auditd y visualización de eventos" style="width: 92%; max-width: 600px;" class="preview-img">
+    <img src="assets/img/buenas4.jpg" alt="Activación del servicio auditd y visualización de eventos" style="width: 92%; max-width: 600px;" class="preview-img">
   </div>
-</li>
-
-  <li>
+</li><li>
   <div class="text-black mb-6">
     <p><strong>Fase 4: Verificación de integridad con AIDE</strong></p>
-    <ul>
-      <li>Instalación de la herramienta:</li>
-      <pre>sudo apt install aide</pre>
-
-      <li>Inicialización de la base de datos de integridad:</li>
-      <pre>sudo aideinit</pre>
-      <pre>sudo cp /var/lib/aide/aide.db.new /var/lib/aide/aide.db</pre>
-
-      <li>Ejecución del escaneo de integridad:</li>
-      <pre>sudo aide --config=/etc/aide/aide.conf --check</pre>
-
-      <li>Visualización de advertencias y rutas no verificables:</li>
-      <pre>tail -n 20 /var/log/aide/aide.log</pre>
-    </ul>
+    <ul><li>Instalación de la herramienta:</li></ul><pre>sudo apt install aide</pre><ul><li>Inicialización de la base de datos de integridad:</li></ul><pre>sudo aideinit</pre><pre>sudo cp /var/lib/aide/aide.db.new /var/lib/aide/aide.db</pre><ul><li>Ejecución del escaneo de integridad:</li></ul><pre>sudo aide --config=/etc/aide/aide.conf --check</pre><ul><li>Visualización de advertencias y rutas no verificables:</li></ul><pre>tail -n 20 /var/log/aide/aide.log</pre>
 
     <p style="margin-bottom: 1.5rem;">
       Esta fase permite detectar modificaciones no autorizadas en archivos clave del sistema. AIDE compara el estado actual con una base de referencia y reporta cualquier alteración, reforzando la seguridad pasiva y la trazabilidad.
@@ -292,27 +194,12 @@
       Se han registrado advertencias en rutas dinámicas y contenedores, lo cual es esperado en entornos con Docker. La configuración puede ajustarse para excluir rutas volátiles y centrarse en directorios críticos como <code>/etc</code>, <code>/usr/bin</code> y <code>/var/log</code>.
     </p>
 
-    <img src="https://rafaelmperez.com/assets/img/buenas5.jpg" alt="Salida del escaneo de integridad con AIDE" style="width: 92%; max-width: 600px;" class="preview-img">
+    <img src="assets/img/buenas5.jpg" alt="Salida del escaneo de integridad con AIDE" style="width: 92%; max-width: 600px;" class="preview-img">
   </div>
-</li>
-
-
-<li>
+</li><li>
   <div class="text-black mb-6">
     <p><strong>Fase 5: Auditoría general con Lynis</strong></p>
-    <ul>
-      <li>Instalación del auditor de seguridad:</li>
-      <pre>sudo apt install lynis</pre>
-
-      <li>Ejecución del escaneo completo del sistema:</li>
-      <pre>sudo lynis audit system</pre>
-
-      <li>Visualización del resumen final:</li>
-      <pre>tail -n 20 /var/log/lynis-report.dat</pre>
-
-      <li>Revisión de sugerencias defensivas:</li>
-      <pre>grep suggestion /var/log/lynis-report.dat</pre>
-    </ul>
+    <ul><li>Instalación del auditor de seguridad:</li></ul><pre>sudo apt install lynis</pre><ul><li>Ejecución del escaneo completo del sistema:</li></ul><pre>sudo lynis audit system</pre><ul><li>Visualización del resumen final:</li></ul><pre>tail -n 20 /var/log/lynis-report.dat</pre><ul><li>Revisión de sugerencias defensivas:</li></ul><pre>grep suggestion /var/log/lynis-report.dat</pre>
 
     <p style="margin-bottom: 1.5rem;">
       Esta fase permite evaluar el estado general del sistema tras aplicar las medidas de bastionado. Lynis analiza múltiples áreas: autenticación, permisos, servicios, kernel, logs, firewall y más, ofreciendo recomendaciones concretas para reforzar la seguridad.
@@ -322,14 +209,10 @@
       El informe generado incluye una puntuación de seguridad, advertencias y sugerencias técnicas. Estas pueden integrarse como tareas futuras o como checklist de mejora continua. Lynis no modifica el sistema, lo que garantiza trazabilidad y control total por parte del administrador.
     </p>
 
-    <img src="https://rafaelmperez.com/assets/img/buenas6.jpg" alt="Informe de auditoría generado por Lynis" style="width: 92%; max-width: 600px;" class="preview-img">
+    <img src="assets/img/buenas6.jpg" alt="Informe de auditoría generado por Lynis" style="width: 92%; max-width: 600px;" class="preview-img">
   </div>
-</li>
-
-
-
-<div class="text-black mb-6">
-  <h3 class="text-xl font-semibold mt-8 mb-4 font-montserrat">Resultado:</h3>
+</li></ol><div class="text-black mb-6">
+  <h3 id="resultado" class="text-xl font-semibold mt-8 mb-4 font-montserrat">Resultado:</h3>
 
   <p style="margin-bottom: 1.5rem;">
     El sistema, tras aplicar cinco módulos defensivos, presenta una configuración endurecida y trazable. Se ha deshabilitado el acceso remoto como <code>root</code>, se ha activado un firewall restrictivo con reglas explícitas, y se han incorporado mecanismos de auditoría y verificación de integridad.
@@ -342,16 +225,11 @@
   <p style="margin-bottom: 1.5rem;">
     El entorno resultante es ligero, reproducible y ampliable. Puede integrarse con herramientas como Grafana para visualización de logs o con Suricata para detección avanzada. El proyecto demuestra cómo bastionar un sistema Linux desde cero, con trazabilidad completa y enfoque profesional.
   </p>
-</div>
-
-
-
-<div class="p-4 sm:p-6 mt-16 mb-6 bg-white rounded-lg shadow-md">
+</div><div class="p-4 sm:p-6 mt-16 mb-6 bg-white rounded-lg shadow-md">
   <h3 class="text-lg sm:text-xl font-semibold mt-6 mb-2 font-montserrat">
     Conclusiones y Recomendaciones Finales:
   </h3>
-  <h3 id="conclusiones" class="text-xl font-semibold mt-8 mb-4 font-montserrat scroll-mt-24">
-  </h3>
+  <span id="conclusiones" class="block scroll-mt-24"></span>
 
   <p class="text-black mb-4 leading-relaxed text-sm sm:text-base">
     El sistema ha evolucionado desde una instalación limpia y expuesta a una infraestructura bastionada, trazable y evaluada. Se han aplicado cinco medidas defensivas clave que refuerzan la seguridad operativa sin depender de soluciones externas ni complejidad innecesaria.
@@ -379,20 +257,13 @@
   <p class="text-black leading-relaxed text-sm sm:text-base mt-4 italic">
     <strong>📌Nota: Este proyecto no termina aquí. Se contempla la integración futura con herramientas como <code class="bg-gray-200 px-1 rounded">Grafana</code> para visualización de eventos y <code class="bg-gray-200 px-1 rounded">Suricata</code> para detección avanzada. La mejora continua forma parte del compromiso con la ciberseguridad aplicada.</strong>
   </p>
-</div>
-
-
-  
-<div class="flex items-center">
-  <a href="" class="text-sm flex items-center ml-auto text-black">
+</div><div class="flex items-center">
+  <a href="restodeproyectos.html" class="text-sm flex items-center ml-auto text-black">
     Siguiente práctica técnica <span class="ml-1">→</span>
   </a>
-  <h3 id="conclusiones" class="text-xl font-semibold mt-8 mb-4 font-montserrat scroll-mt-24">
-  </h3>
-</div>
-  </p>
-</div>
-  </main>
+  <span id="conclusiones" class="block scroll-mt-24"></span>
+</div><p></p></div>
+  </div></main>
   
 
  <footer class="text-center py-6 mt-16 font-montserrat" style="background-color: #000; color: rgb(255, 204, 0);">
@@ -400,5 +271,5 @@
 </footer>
 
 
-</body>
-</html>
+
+</body></html>
