@@ -14,29 +14,16 @@
   },
   "profiles": {
     "es": {
-      "summary": "Cuando alguien no puede seguir trabajando, empiezo por preguntarle qué estaba intentando hacer. Si el mismo problema se repite, busco qué podemos cambiar para evitarlo.",
-      "areas_of_interest": "Busco un puesto junior en soporte, sistemas u operaciones digitales donde pueda automatizar tareas repetitivas. Trabajo desde España en español y francés.",
-      "education_and_languages": "Técnico en Sistemas Microinformáticos y Redes (SMR). Administración de Sistemas Informáticos en Red (ASIR) en curso en ILERNA. Cisco CCST Networking y Cybersecurity, Microsoft Azure Fundamentals (AZ-900) y Google Cybersecurity. Español nativo y francés de uso profesional.",
+      "summary": "En REVEX France atendí incidencias en francés. Cuando el caso pasaba a otro técnico, dejaba las pruebas por escrito para que el usuario no tuviera que empezar de cero.",
+      "areas_of_interest": "Busco un puesto de soporte N1 o de técnico junior de sistemas. Vivo en la provincia de Sevilla y puedo incorporarme de inmediato. Me interesa automatizar tareas repetitivas.",
+      "education_and_languages": "Técnico en Sistemas Microinformáticos y Redes (SMR), ILERNA, marzo de 2026. Grado superior de Administración de Sistemas Informáticos en Red (ASIR) en ILERNA desde septiembre de 2026. Cisco CCST Networking y Cybersecurity (2025), Microsoft Azure Fundamentals AZ-900 (2026) y Google Cybersecurity. Español nativo y francés de uso profesional. Viví ocho años en Grenoble.",
       "scope_note": "Los ejemplos de soporte y de H-SHIELD utilizan datos ficticios. El informe de Ubuntu corresponde a mi laboratorio.",
       "evidence": [
-        {
-          "id": "hh",
-          "skill": "Herrera Hoy",
-          "claim": "Dirijo Herrera Hoy, mi productora audiovisual independiente. Organicé el catálogo por pueblos para que quien olvide el título de una canción pueda encontrarla y compartirla. Uso FARO para revisar los contactos previos y evitar enviar la misma propuesta dos veces. Entre febrero y diciembre de 2026, la página de Facebook de Herrera Hoy registró unas 101.000 interacciones, según los datos que facilité a Priego Digital.",
-          "evidence_type": "Proyecto propio · Dirección creativa",
-          "source": "https://rafaelmperez.com/casos/herrera-hoy.html",
-          "production_source": "https://rafaelmperez.com/casos/herrera-hoy.html",
-          "other_sources": [
-            "https://herrerahoy.es/productora/",
-            "https://priegodigital.es/noticia/17233-esto-es-priego-una-cancion-creada-con-inteligencia-artificial-que-rinde-homenaje-a-priego-de-cordoba",
-            "https://herrerahoy.es/"
-          ]
-        },
         {
           "id": "local",
           "skill": "Bash e IA local",
           "claim": "Registro los comandos de cada sesión con Bash. Contrasto las explicaciones de Gemma 2B con lo que veo en la terminal antes de generar el informe con Markdown y Pandoc.",
-          "evidence_type": "Proyecto propio · Documentación",
+          "evidence_type": "Proyecto propio · Documentación · 2025",
           "source": "https://rafaelmperez.com/casos/automatizacion.html",
           "production_source": "https://rafaelmperez.com/casos/automatizacion.html",
           "other_sources": [
@@ -46,17 +33,30 @@
         {
           "id": "lynis",
           "skill": "Linux y seguridad",
-          "claim": "Apliqué cambios de seguridad por etapas y repetí la auditoría. El índice de Lynis pasó de 68 a 87 sobre 100 en el equipo de prueba.",
-          "evidence_type": "Laboratorio · Ubuntu 24.04 LTS",
+          "claim": "Reforcé la autenticación con PAM, activé las actualizaciones automáticas y centralicé los registros con rsyslog. El índice Lynis pasó de 68 a 87 sobre 100 en el equipo de prueba.",
+          "evidence_type": "Laboratorio · Ubuntu 24.04 LTS · 2025",
           "source": "https://rafaelmperez.com/docs/Rafael_MPerez_Bastionado_Ubuntu24.04_Informe_Tecnico.pdf",
           "production_source": "https://rafaelmperez.com/docs/Rafael_MPerez_Bastionado_Ubuntu24.04_Informe_Tecnico.pdf",
           "other_sources": []
         },
         {
+          "id": "hh",
+          "skill": "Herrera Hoy",
+          "claim": "Dirijo mi productora audiovisual independiente. Organicé el catálogo por pueblos para encontrar canciones sin saber el título. Uso FARO para detectar propuestas repetidas a un mismo medio.",
+          "evidence_type": "Proyecto propio · 2026–actualidad",
+          "source": "https://rafaelmperez.com/casos/herrera-hoy.html",
+          "production_source": "https://rafaelmperez.com/casos/herrera-hoy.html",
+          "other_sources": [
+            "https://herrerahoy.es/productora/",
+            "https://priegodigital.es/noticia/17233-esto-es-priego-una-cancion-creada-con-inteligencia-artificial-que-rinde-homenaje-a-priego-de-cordoba",
+            "https://herrerahoy.es/"
+          ]
+        },
+        {
           "id": "nmap",
           "skill": "Python y Nmap",
           "claim": "Automaticé la comparación de revisiones de red autorizadas para detectar cambios en los servicios. El programa exporta los resultados en JSON y CSV.",
-          "evidence_type": "Código público",
+          "evidence_type": "Código público · 2025",
           "source": "https://github.com/rafaelmperez/nmap-auto-scanner",
           "production_source": "https://github.com/rafaelmperez/nmap-auto-scanner",
           "other_sources": []
@@ -65,14 +65,14 @@
           "id": "hshield",
           "skill": "H-SHIELD",
           "claim": "Ante un cambio en el sistema, comparo el estado actual con la configuración de referencia antes de decidir si intervenir.",
-          "evidence_type": "Simulación de una pyme",
+          "evidence_type": "Simulación de una pyme · 2026",
           "source": "https://rafaelmperez.com/casos/h-shield.html",
           "production_source": "https://rafaelmperez.com/casos/h-shield.html",
           "other_sources": []
         },
         {
           "id": "docencia",
-          "skill": "Formación técnica",
+          "skill": "Selección como formador",
           "claim": "Fundación GoodJobs me seleccionó como formador para el programa IMPACT en 2025.",
           "evidence_type": "Fundación GoodJobs · 2025",
           "source": "https://rafaelmperez.com/#docencia",
@@ -92,35 +92,22 @@
       "professional_experience": {
         "company": "REVEX France",
         "period": "2022–2025",
-        "description": "Atendí en francés incidencias de Windows, Office 365 y conexión a la red. Gestioné cuentas y permisos en Active Directory. Al pasar un caso a segundo nivel, dejaba por escrito las pruebas y los resultados para que el usuario no tuviera que explicarlo todo otra vez.",
+        "description": "Atendí en francés consultas e incidencias de Windows y Office 365. Diagnostiqué problemas de conexión a la red en puestos de usuario. Gestioné cuentas y permisos de acceso en Active Directory. Al escalar a segundo nivel, documenté las pruebas y sus resultados para que el usuario no tuviera que repetir su explicación.",
         "example": "https://rafaelmperez.com/encaje-sistemas.html#ticket",
         "simulation": true
       }
     },
     "fr": {
-      "summary": "Quand une personne ne peut plus travailler, je lui demande d’abord ce qu’elle cherchait à faire. Si le problème revient, je cherche avec elle ce qui pourrait éviter qu’il se reproduise.",
-      "areas_of_interest": "Je recherche un poste junior en support informatique, en administration système ou en opérations numériques, avec des tâches à automatiser. Je travaille en français et en espagnol depuis l’Espagne.",
-      "education_and_languages": "Diplôme espagnol de technicien en informatique et réseaux (SMR). Formation en administration des systèmes et réseaux (ASIR) en cours chez ILERNA. Cisco CCST Networking et Cybersecurity, Microsoft Azure Fundamentals (AZ-900) et Google Cybersecurity. Espagnol langue maternelle et français courant.",
+      "summary": "Chez REVEX France, j’assurais le support en français. Quand je passais le relais, je consignais les vérifications déjà faites pour éviter à l’utilisateur de tout réexpliquer.",
+      "areas_of_interest": "Je recherche un poste de technicien support N1 ou de technicien systèmes junior. Je vis dans la province de Séville et suis disponible immédiatement. J’aime automatiser les tâches répétitives.",
+      "education_and_languages": "Diplôme espagnol de technicien en informatique et réseaux (SMR), ILERNA, mars 2026. Formation supérieure en administration des systèmes et réseaux (ASIR) chez ILERNA depuis septembre 2026. Cisco CCST Networking et Cybersecurity (2025), Microsoft Azure Fundamentals AZ-900 (2026) et Google Cybersecurity. Espagnol langue maternelle et français professionnel. J’ai vécu huit ans à Grenoble.",
       "scope_note": "Les exemples de support et de H-SHIELD reposent sur des données fictives. Le rapport Ubuntu concerne mon environnement de test.",
       "evidence": [
-        {
-          "id": "hh",
-          "skill": "Herrera Hoy",
-          "claim": "Je dirige Herrera Hoy, ma structure indépendante de production audiovisuelle. J’ai classé les chansons par commune pour que chacun puisse les retrouver et les partager sans en connaître le titre. Je vérifie mes échanges dans FARO pour éviter de solliciter deux fois un même média. De février à décembre 2026, la page Facebook de Herrera Hoy a enregistré environ 101 000 interactions, selon les chiffres que j’ai communiqués à Priego Digital.",
-          "evidence_type": "Projet personnel · Direction artistique",
-          "source": "https://rafaelmperez.com/casos/herrera-hoy.html",
-          "production_source": "https://rafaelmperez.com/casos/herrera-hoy.html",
-          "other_sources": [
-            "https://herrerahoy.es/fr/productora/",
-            "https://priegodigital.es/noticia/17233-esto-es-priego-una-cancion-creada-con-inteligencia-artificial-que-rinde-homenaje-a-priego-de-cordoba",
-            "https://herrerahoy.es/"
-          ]
-        },
         {
           "id": "local",
           "skill": "Bash et IA locale",
           "claim": "Avec Bash, je consigne les commandes de chaque session. Je vérifie les explications de Gemma 2B dans le terminal avant de produire le rapport avec Markdown et Pandoc.",
-          "evidence_type": "Projet personnel · Documentation",
+          "evidence_type": "Projet personnel · Documentation · 2025",
           "source": "https://rafaelmperez.com/casos/automatizacion.html",
           "production_source": "https://rafaelmperez.com/casos/automatizacion.html",
           "other_sources": [
@@ -130,17 +117,30 @@
         {
           "id": "lynis",
           "skill": "Linux et sécurité",
-          "claim": "J’ai renforcé la configuration par étapes, puis renouvelé l’audit. L’indice Lynis de la machine de test est passé de 68 à 87 sur 100.",
-          "evidence_type": "Laboratoire · Ubuntu 24.04 LTS",
+          "claim": "J’ai renforcé l’authentification avec PAM, activé les mises à jour automatiques et centralisé les journaux avec rsyslog. L’indice Lynis est passé de 68 à 87 sur 100 sur la machine de test.",
+          "evidence_type": "Laboratoire · Ubuntu 24.04 LTS · 2025",
           "source": "https://rafaelmperez.com/docs/Rafael_MPerez_Bastionado_Ubuntu24.04_Informe_Tecnico.pdf",
           "production_source": "https://rafaelmperez.com/docs/Rafael_MPerez_Bastionado_Ubuntu24.04_Informe_Tecnico.pdf",
           "other_sources": []
         },
         {
+          "id": "hh",
+          "skill": "Herrera Hoy",
+          "claim": "Je dirige ma structure indépendante de production audiovisuelle. J’ai classé les chansons par commune pour les retrouver sans connaître le titre. Avec FARO, je repère les propositions en double.",
+          "evidence_type": "Projet personnel · Depuis 2026",
+          "source": "https://rafaelmperez.com/casos/herrera-hoy.html",
+          "production_source": "https://rafaelmperez.com/casos/herrera-hoy.html",
+          "other_sources": [
+            "https://herrerahoy.es/fr/productora/",
+            "https://priegodigital.es/noticia/17233-esto-es-priego-una-cancion-creada-con-inteligencia-artificial-que-rinde-homenaje-a-priego-de-cordoba",
+            "https://herrerahoy.es/"
+          ]
+        },
+        {
           "id": "nmap",
           "skill": "Python et Nmap",
           "claim": "J’ai automatisé la comparaison des contrôles réseau autorisés afin de repérer les changements de services. Le programme exporte les résultats aux formats JSON et CSV.",
-          "evidence_type": "Dépôt public",
+          "evidence_type": "Dépôt public · 2025",
           "source": "https://github.com/rafaelmperez/nmap-auto-scanner",
           "production_source": "https://github.com/rafaelmperez/nmap-auto-scanner",
           "other_sources": []
@@ -149,14 +149,14 @@
           "id": "hshield",
           "skill": "H-SHIELD",
           "claim": "Lorsqu’un écart est signalé, je compare l’état du système à la configuration de référence avant de décider s’il faut intervenir.",
-          "evidence_type": "Simulation en PME",
+          "evidence_type": "Simulation en PME · 2026",
           "source": "https://rafaelmperez.com/casos/h-shield.html",
           "production_source": "https://rafaelmperez.com/casos/h-shield.html",
           "other_sources": []
         },
         {
           "id": "docencia",
-          "skill": "Formation technique",
+          "skill": "Sélection comme formateur",
           "claim": "En 2025, la Fundación GoodJobs m’a sélectionné comme formateur pour son programme IMPACT.",
           "evidence_type": "Fundación GoodJobs · 2025",
           "source": "https://rafaelmperez.com/#docencia",
@@ -176,35 +176,22 @@
       "professional_experience": {
         "company": "REVEX France",
         "period": "2022–2025",
-        "description": "J’ai traité en français des incidents liés à Windows, à Office 365 et aux connexions réseau. J’ai géré les comptes et les droits dans Active Directory. Quand je passais le relais au niveau 2, je consignais les tests et leurs résultats pour éviter à la personne de tout réexpliquer.",
+        "description": "J’ai répondu en français aux demandes des utilisateurs de Windows et d’Office 365. J’ai diagnostiqué des problèmes de connexion réseau sur les postes de travail. J’ai géré les comptes et les droits d’accès dans Active Directory. Pour les incidents transmis au niveau 2, j’ai documenté les tests et leurs résultats afin que l’utilisateur n’ait pas à tout réexpliquer.",
         "example": "https://rafaelmperez.com/encaje-sistemas.html#ticket",
         "simulation": true
       }
     },
     "en": {
-      "summary": "When someone is stuck, I start by asking what they were trying to do. If the same issue keeps coming up, I look for a change that could prevent it.",
-      "areas_of_interest": "I’m looking for a junior role in IT support, systems administration or digital operations where I can automate repetitive tasks. I’m based in Spain and work in Spanish and French.",
-      "education_and_languages": "Spanish vocational qualification in IT systems and networking (SMR). Currently studying network systems administration (ASIR) at ILERNA. Cisco CCST Networking and Cybersecurity, Microsoft Azure Fundamentals (AZ-900) and Google Cybersecurity. Native Spanish and professional French.",
+      "summary": "At REVEX France I supported users in French. When I passed an issue to a colleague, I recorded the checks I had made so the user didn’t have to start over.",
+      "areas_of_interest": "I’m looking for a first-line IT support or junior systems role. I live in the province of Seville, Spain, and can start immediately. I enjoy automating repetitive tasks.",
+      "education_and_languages": "Spanish vocational qualification in IT systems and networking (SMR), ILERNA, March 2026. Studying network systems administration (ASIR) at ILERNA since September 2026. Cisco CCST Networking and Cybersecurity (2025), Microsoft Azure Fundamentals AZ-900 (2026) and Google Cybersecurity. I work in Spanish (native) and French (professional). I lived in Grenoble for eight years.",
       "scope_note": "The support and H-SHIELD examples use fictional data. The Ubuntu report covers my test environment.",
       "evidence": [
-        {
-          "id": "hh",
-          "skill": "Herrera Hoy",
-          "claim": "I run Herrera Hoy, my independent audiovisual production studio. I organised the catalogue by town so listeners can find and share a song even if they forget the title. I use FARO to check previous conversations and avoid sending the same pitch twice. From February to December 2026, the Herrera Hoy Facebook page recorded about 101,000 interactions, according to figures I supplied to Priego Digital.",
-          "evidence_type": "Independent project · Creative direction",
-          "source": "https://rafaelmperez.com/casos/herrera-hoy.html",
-          "production_source": "https://rafaelmperez.com/casos/herrera-hoy.html",
-          "other_sources": [
-            "https://herrerahoy.es/en/productora/",
-            "https://priegodigital.es/noticia/17233-esto-es-priego-una-cancion-creada-con-inteligencia-artificial-que-rinde-homenaje-a-priego-de-cordoba",
-            "https://herrerahoy.es/"
-          ]
-        },
         {
           "id": "local",
           "skill": "Bash and local AI",
           "claim": "I use Bash to log commands from each session. I check Gemma 2B’s explanations against what I see in the terminal before generating the report with Markdown and Pandoc.",
-          "evidence_type": "Personal project · Documentation",
+          "evidence_type": "Personal project · Documentation · 2025",
           "source": "https://rafaelmperez.com/casos/automatizacion.html",
           "production_source": "https://rafaelmperez.com/casos/automatizacion.html",
           "other_sources": [
@@ -214,17 +201,30 @@
         {
           "id": "lynis",
           "skill": "Linux security",
-          "claim": "I applied security changes in stages and repeated the audit. The Lynis hardening index on my test machine rose from 68 to 87 out of 100.",
-          "evidence_type": "Lab · Ubuntu 24.04 LTS",
+          "claim": "I strengthened authentication with PAM, enabled automatic updates and centralised logs with rsyslog. The Lynis hardening index rose from 68 to 87 out of 100 on my test machine.",
+          "evidence_type": "Lab · Ubuntu 24.04 LTS · 2025",
           "source": "https://rafaelmperez.com/docs/Rafael_MPerez_Bastionado_Ubuntu24.04_Informe_Tecnico.pdf",
           "production_source": "https://rafaelmperez.com/docs/Rafael_MPerez_Bastionado_Ubuntu24.04_Informe_Tecnico.pdf",
           "other_sources": []
         },
         {
+          "id": "hh",
+          "skill": "Herrera Hoy",
+          "claim": "I run my own independent audiovisual studio. I organised the catalogue by town to help people find a song without knowing its title. I use FARO to identify duplicate pitches to media outlets.",
+          "evidence_type": "Independent project · 2026–present",
+          "source": "https://rafaelmperez.com/casos/herrera-hoy.html",
+          "production_source": "https://rafaelmperez.com/casos/herrera-hoy.html",
+          "other_sources": [
+            "https://herrerahoy.es/en/productora/",
+            "https://priegodigital.es/noticia/17233-esto-es-priego-una-cancion-creada-con-inteligencia-artificial-que-rinde-homenaje-a-priego-de-cordoba",
+            "https://herrerahoy.es/"
+          ]
+        },
+        {
           "id": "nmap",
           "skill": "Python and Nmap",
           "claim": "I automated comparisons between authorised network checks to identify changes in services. The tool exports the results in JSON and CSV.",
-          "evidence_type": "Public repository",
+          "evidence_type": "Public repository · 2025",
           "source": "https://github.com/rafaelmperez/nmap-auto-scanner",
           "production_source": "https://github.com/rafaelmperez/nmap-auto-scanner",
           "other_sources": []
@@ -233,14 +233,14 @@
           "id": "hshield",
           "skill": "H-SHIELD",
           "claim": "When the system flags a change, I compare the current state with a baseline before deciding whether to intervene.",
-          "evidence_type": "Small business simulation",
+          "evidence_type": "Small business simulation · 2026",
           "source": "https://rafaelmperez.com/casos/h-shield.html",
           "production_source": "https://rafaelmperez.com/casos/h-shield.html",
           "other_sources": []
         },
         {
           "id": "docencia",
-          "skill": "Technical training",
+          "skill": "Trainer selection",
           "claim": "Fundación GoodJobs selected me as a trainer for the IMPACT programme in 2025.",
           "evidence_type": "Fundación GoodJobs · 2025",
           "source": "https://rafaelmperez.com/#docencia",
@@ -260,7 +260,7 @@
       "professional_experience": {
         "company": "REVEX France",
         "period": "2022–2025",
-        "description": "I resolved Windows, Office 365 and network issues in French and managed accounts and permissions in Active Directory. When I escalated a case to second-line support, I documented what I had tried and the results so the user wouldn’t have to explain everything again.",
+        "description": "I handled Windows and Office 365 support requests in French. I diagnosed network connectivity issues on users’ workstations. I managed accounts and access permissions in Active Directory. When escalating to second-line support, I documented the tests and results so users wouldn’t have to explain the issue again.",
         "example": "https://rafaelmperez.com/encaje-sistemas.html#ticket",
         "simulation": true
       }
@@ -359,7 +359,7 @@
     {
       "title": "Bastionado de Ubuntu 24.04.",
       "description": "Auditoría, endurecimiento por capas y validación de cambios en un sistema Linux.",
-      "evidence_type": "02 / Laboratorio documentado",
+      "evidence_type": "02 / Laboratorio documentado · 2025",
       "url": "casos/bastionado.html"
     },
     {

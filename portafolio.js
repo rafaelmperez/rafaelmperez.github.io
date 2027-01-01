@@ -5,14 +5,19 @@
   const result = document.querySelector('#result');
   const clear = document.querySelector('.clear');
   const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-  const index = cards.map(card => normalize(card.textContent + ' ' + card.dataset.key));
+  const index = cards.map(card => {
+    const parts = [...card.querySelectorAll('.eyebrow, h3, p, a')].map(el => el.textContent);
+    return normalize([...parts, card.dataset.key].join(' ')).split(/[^a-z0-9]+/).filter(Boolean);
+  });
   let area = 'all';
   function refresh() {
-    const words = normalize(search.value).trim().split(/\s+/);
+    const words = normalize(search.value).split(/[^a-z0-9]+/).filter(Boolean);
     let shown = 0;
     cards.forEach((card, i) => {
       const match = area === 'all' || card.dataset.area.split(' ').includes(area);
-      card.hidden = !match || !words.every(word => index[i].includes(word));
+      card.hidden = !match || !words.every(word =>
+        index[i].some(token => word.length <= 2 ? token === word : token.startsWith(word))
+      );
       if (!card.hidden) shown++;
     });
     controls.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filter === area)));

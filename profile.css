@@ -72,3 +72,6 @@ h3,.job h2{font-size:12pt;font-weight:bold;margin:0}
 .job .overline{display:none}
 .stat,.education{margin:5pt 0}
 }
+
+.job ul{margin:0;padding-left:1.2em}.job li+li{margin-top:.35em}
+@media print{.job li+li{margin:0}.job,.case{padding:5pt 0}.education{margin:4pt 0}body{font-size:9.5pt}}

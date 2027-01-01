@@ -1,49 +1,52 @@
 Rafael Moreno Pérez
-Support informatique · Automatisation · Opérations numériques
+Technicien support N1 en français et en espagnol
 Espagne · Français et espagnol
 rmp.blueteam@proton.me
 https://rafaelmperez.com/
 https://github.com/rafaelmperez
 
-Quand une personne ne peut plus travailler, je lui demande d’abord ce qu’elle cherchait à faire. Si le problème revient, je cherche avec elle ce qui pourrait éviter qu’il se reproduise.
-Je recherche un poste junior en support informatique, en administration système ou en opérations numériques, avec des tâches à automatiser. Je travaille en français et en espagnol depuis l’Espagne.
+Chez REVEX France, j’assurais le support en français. Quand je passais le relais, je consignais les vérifications déjà faites pour éviter à l’utilisateur de tout réexpliquer.
+Je recherche un poste de technicien support N1 ou de technicien systèmes junior. Je vis dans la province de Séville et suis disponible immédiatement. J’aime automatiser les tâches répétitives.
 
 EXPÉRIENCE PROFESSIONNELLE
 REVEX France · Support informatique de niveau 1 · 2022–2025
-J’ai traité en français des incidents liés à Windows, à Office 365 et aux connexions réseau. J’ai géré les comptes et les droits dans Active Directory. Quand je passais le relais au niveau 2, je consignais les tests et leurs résultats pour éviter à la personne de tout réexpliquer.
+• J’ai répondu en français aux demandes des utilisateurs de Windows et d’Office 365.
+• J’ai diagnostiqué des problèmes de connexion réseau sur les postes de travail.
+• J’ai géré les comptes et les droits d’accès dans Active Directory.
+• Pour les incidents transmis au niveau 2, j’ai documenté les tests et leurs résultats afin que l’utilisateur n’ait pas à tout réexpliquer.
 Simulation en espagnol · Réponse en français — https://rafaelmperez.com/encaje-sistemas.html#ticket
 
 PROJETS ET RÉSULTATS
 
-Herrera Hoy · Projet personnel · Direction artistique
-Je dirige Herrera Hoy, ma structure indépendante de production audiovisuelle. J’ai classé les chansons par commune pour que chacun puisse les retrouver et les partager sans en connaître le titre. Je vérifie mes échanges dans FARO pour éviter de solliciter deux fois un même média.
+Bash et IA locale · Projet personnel · Documentation · 2025
+Avec Bash, je consigne les commandes de chaque session. Je vérifie les explications de Gemma 2B dans le terminal avant de produire le rapport avec Markdown et Pandoc.
+Voir les étapes — https://rafaelmperez.com/casos/automatizacion.html
+Voir la session et le rapport — https://rafaelmperez.com/assets/img/proyecto_pipeline1.jpg
+
+Linux et sécurité · Laboratoire · Ubuntu 24.04 LTS · 2025
+J’ai renforcé l’authentification avec PAM, activé les mises à jour automatiques et centralisé les journaux avec rsyslog. L’indice Lynis est passé de 68 à 87 sur 100 sur la machine de test.
+Lire le rapport technique — https://rafaelmperez.com/docs/Rafael_MPerez_Bastionado_Ubuntu24.04_Informe_Tecnico.pdf
+
+Herrera Hoy · Projet personnel · Depuis 2026
+Je dirige ma structure indépendante de production audiovisuelle. J’ai classé les chansons par commune pour les retrouver sans connaître le titre. Avec FARO, je repère les propositions en double.
 De février à décembre 2026, la page Facebook de Herrera Hoy a enregistré environ 101 000 interactions, selon les chiffres que j’ai communiqués à Priego Digital.
 Étude de cas en espagnol — https://rafaelmperez.com/casos/herrera-hoy.html
 Voir la bande démo — https://herrerahoy.es/fr/productora/
 Lire Priego Digital — https://priegodigital.es/noticia/17233-esto-es-priego-una-cancion-creada-con-inteligencia-artificial-que-rinde-homenaje-a-priego-de-cordoba
 Parcourir le catalogue — https://herrerahoy.es/
 
-Bash et IA locale · Projet personnel · Documentation
-Avec Bash, je consigne les commandes de chaque session. Je vérifie les explications de Gemma 2B dans le terminal avant de produire le rapport avec Markdown et Pandoc.
-Voir les étapes — https://rafaelmperez.com/casos/automatizacion.html
-Voir la session et le rapport — https://rafaelmperez.com/assets/img/proyecto_pipeline1.jpg
-
-Linux et sécurité · Laboratoire · Ubuntu 24.04 LTS
-J’ai renforcé la configuration par étapes, puis renouvelé l’audit. L’indice Lynis de la machine de test est passé de 68 à 87 sur 100.
-Lire le rapport technique — https://rafaelmperez.com/docs/Rafael_MPerez_Bastionado_Ubuntu24.04_Informe_Tecnico.pdf
-
-Python et Nmap · Dépôt public
+Python et Nmap · Dépôt public · 2025
 J’ai automatisé la comparaison des contrôles réseau autorisés afin de repérer les changements de services. Le programme exporte les résultats aux formats JSON et CSV.
 Voir le code — https://github.com/rafaelmperez/nmap-auto-scanner
 
-H-SHIELD · Simulation en PME
+H-SHIELD · Simulation en PME · 2026
 Lorsqu’un écart est signalé, je compare l’état du système à la configuration de référence avant de décider s’il faut intervenir.
 Essayer la simulation — https://rafaelmperez.com/casos/h-shield.html
 
 FORMATION ET LANGUES
-Diplôme espagnol de technicien en informatique et réseaux (SMR). Formation en administration des systèmes et réseaux (ASIR) en cours chez ILERNA. Cisco CCST Networking et Cybersecurity, Microsoft Azure Fundamentals (AZ-900) et Google Cybersecurity. Espagnol langue maternelle et français courant.
+Diplôme espagnol de technicien en informatique et réseaux (SMR), ILERNA, mars 2026. Formation supérieure en administration des systèmes et réseaux (ASIR) chez ILERNA depuis septembre 2026. Cisco CCST Networking et Cybersecurity (2025), Microsoft Azure Fundamentals AZ-900 (2026) et Google Cybersecurity. Espagnol langue maternelle et français professionnel. J’ai vécu huit ans à Grenoble.
 
-Formation technique · Fundación GoodJobs · 2025
+Sélection comme formateur · Fundación GoodJobs · 2025
 En 2025, la Fundación GoodJobs m’a sélectionné comme formateur pour son programme IMPACT.
 Voir le parcours — https://rafaelmperez.com/#docencia
 

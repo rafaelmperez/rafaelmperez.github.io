@@ -1,49 +1,52 @@
 Rafael Moreno Pérez
-IT support · Automation · Digital operations
+First-line IT support in French and Spanish
 Spain · Spanish and French
 rmp.blueteam@proton.me
 https://rafaelmperez.com/
 https://github.com/rafaelmperez
 
-When someone is stuck, I start by asking what they were trying to do. If the same issue keeps coming up, I look for a change that could prevent it.
-I’m looking for a junior role in IT support, systems administration or digital operations where I can automate repetitive tasks. I’m based in Spain and work in Spanish and French.
+At REVEX France I supported users in French. When I passed an issue to a colleague, I recorded the checks I had made so the user didn’t have to start over.
+I’m looking for a first-line IT support or junior systems role. I live in the province of Seville, Spain, and can start immediately. I enjoy automating repetitive tasks.
 
 WORK EXPERIENCE
 REVEX France · First-line IT support · 2022–2025
-I resolved Windows, Office 365 and network issues in French and managed accounts and permissions in Active Directory. When I escalated a case to second-line support, I documented what I had tried and the results so the user wouldn’t have to explain everything again.
+• I handled Windows and Office 365 support requests in French.
+• I diagnosed network connectivity issues on users’ workstations.
+• I managed accounts and access permissions in Active Directory.
+• When escalating to second-line support, I documented the tests and results so users wouldn’t have to explain the issue again.
 Simulation in Spanish · Reply in French — https://rafaelmperez.com/encaje-sistemas.html#ticket
 
 PROJECTS AND RESULTS
 
-Herrera Hoy · Independent project · Creative direction
-I run Herrera Hoy, my independent audiovisual production studio. I organised the catalogue by town so listeners can find and share a song even if they forget the title. I use FARO to check previous conversations and avoid sending the same pitch twice.
+Bash and local AI · Personal project · Documentation · 2025
+I use Bash to log commands from each session. I check Gemma 2B’s explanations against what I see in the terminal before generating the report with Markdown and Pandoc.
+See the workflow — https://rafaelmperez.com/casos/automatizacion.html
+View session and report — https://rafaelmperez.com/assets/img/proyecto_pipeline1.jpg
+
+Linux security · Lab · Ubuntu 24.04 LTS · 2025
+I strengthened authentication with PAM, enabled automatic updates and centralised logs with rsyslog. The Lynis hardening index rose from 68 to 87 out of 100 on my test machine.
+Read the technical report — https://rafaelmperez.com/docs/Rafael_MPerez_Bastionado_Ubuntu24.04_Informe_Tecnico.pdf
+
+Herrera Hoy · Independent project · 2026–present
+I run my own independent audiovisual studio. I organised the catalogue by town to help people find a song without knowing its title. I use FARO to identify duplicate pitches to media outlets.
 From February to December 2026, the Herrera Hoy Facebook page recorded about 101,000 interactions, according to figures I supplied to Priego Digital.
 Case study in Spanish — https://rafaelmperez.com/casos/herrera-hoy.html
 Watch the showreel — https://herrerahoy.es/en/productora/
 Read Priego Digital — https://priegodigital.es/noticia/17233-esto-es-priego-una-cancion-creada-con-inteligencia-artificial-que-rinde-homenaje-a-priego-de-cordoba
 Browse the catalogue — https://herrerahoy.es/
 
-Bash and local AI · Personal project · Documentation
-I use Bash to log commands from each session. I check Gemma 2B’s explanations against what I see in the terminal before generating the report with Markdown and Pandoc.
-See the workflow — https://rafaelmperez.com/casos/automatizacion.html
-View session and report — https://rafaelmperez.com/assets/img/proyecto_pipeline1.jpg
-
-Linux security · Lab · Ubuntu 24.04 LTS
-I applied security changes in stages and repeated the audit. The Lynis hardening index on my test machine rose from 68 to 87 out of 100.
-Read the technical report — https://rafaelmperez.com/docs/Rafael_MPerez_Bastionado_Ubuntu24.04_Informe_Tecnico.pdf
-
-Python and Nmap · Public repository
+Python and Nmap · Public repository · 2025
 I automated comparisons between authorised network checks to identify changes in services. The tool exports the results in JSON and CSV.
 Review the code — https://github.com/rafaelmperez/nmap-auto-scanner
 
-H-SHIELD · Small business simulation
+H-SHIELD · Small business simulation · 2026
 When the system flags a change, I compare the current state with a baseline before deciding whether to intervene.
 Try the simulation — https://rafaelmperez.com/casos/h-shield.html
 
 EDUCATION AND LANGUAGES
-Spanish vocational qualification in IT systems and networking (SMR). Currently studying network systems administration (ASIR) at ILERNA. Cisco CCST Networking and Cybersecurity, Microsoft Azure Fundamentals (AZ-900) and Google Cybersecurity. Native Spanish and professional French.
+Spanish vocational qualification in IT systems and networking (SMR), ILERNA, March 2026. Studying network systems administration (ASIR) at ILERNA since September 2026. Cisco CCST Networking and Cybersecurity (2025), Microsoft Azure Fundamentals AZ-900 (2026) and Google Cybersecurity. I work in Spanish (native) and French (professional). I lived in Grenoble for eight years.
 
-Technical training · Fundación GoodJobs · 2025
+Trainer selection · Fundación GoodJobs · 2025
 Fundación GoodJobs selected me as a trainer for the IMPACT programme in 2025.
 View background — https://rafaelmperez.com/#docencia
 
