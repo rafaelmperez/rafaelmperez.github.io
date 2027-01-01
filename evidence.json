@@ -15,7 +15,7 @@
   "profiles": {
     "es": {
       "summary": "En REVEX France atendí incidencias en francés. Cuando el caso pasaba a otro técnico, dejaba las pruebas por escrito para que el usuario no tuviera que empezar de cero.",
-      "areas_of_interest": "Busco un puesto de soporte N1 o de técnico junior de sistemas. Vivo en la provincia de Sevilla y puedo incorporarme de inmediato. Me interesa automatizar tareas repetitivas.",
+      "areas_of_interest": "Busco un puesto de soporte N1 o de técnico junior de sistemas. Puedo trabajar en remoto desde España o en modalidad presencial o híbrida cerca de Estepa y Puente Genil. Puedo incorporarme de inmediato.",
       "education_and_languages": "Técnico en Sistemas Microinformáticos y Redes (SMR), ILERNA, marzo de 2026. Grado superior de Administración de Sistemas Informáticos en Red (ASIR) en ILERNA desde septiembre de 2026. Cisco CCST Networking y Cybersecurity (2025), Microsoft Azure Fundamentals AZ-900 (2026) y Google Cybersecurity. Español nativo y francés de uso profesional. Viví ocho años en Grenoble.",
       "scope_note": "Los ejemplos de soporte y de H-SHIELD utilizan datos ficticios. El informe de Ubuntu corresponde a mi laboratorio.",
       "evidence": [
@@ -99,7 +99,7 @@
     },
     "fr": {
       "summary": "Chez REVEX France, j’assurais le support en français. Quand je passais le relais, je consignais les vérifications déjà faites pour éviter à l’utilisateur de tout réexpliquer.",
-      "areas_of_interest": "Je recherche un poste de technicien support N1 ou de technicien systèmes junior. Je vis dans la province de Séville et suis disponible immédiatement. J’aime automatiser les tâches répétitives.",
+      "areas_of_interest": "Je vise un poste en support N1 ou en administration système junior. Télétravail depuis l’Espagne, présentiel ou hybride près d’Estepa et de Puente Genil. Je suis disponible immédiatement.",
       "education_and_languages": "Diplôme espagnol de technicien en informatique et réseaux (SMR), ILERNA, mars 2026. Formation supérieure en administration des systèmes et réseaux (ASIR) chez ILERNA depuis septembre 2026. Cisco CCST Networking et Cybersecurity (2025), Microsoft Azure Fundamentals AZ-900 (2026) et Google Cybersecurity. Espagnol langue maternelle et français professionnel. J’ai vécu huit ans à Grenoble.",
       "scope_note": "Les exemples de support et de H-SHIELD reposent sur des données fictives. Le rapport Ubuntu concerne mon environnement de test.",
       "evidence": [
@@ -183,7 +183,7 @@
     },
     "en": {
       "summary": "At REVEX France I supported users in French. When I passed an issue to a colleague, I recorded the checks I had made so the user didn’t have to start over.",
-      "areas_of_interest": "I’m looking for a first-line IT support or junior systems role. I live in the province of Seville, Spain, and can start immediately. I enjoy automating repetitive tasks.",
+      "areas_of_interest": "I’m looking for a first-line IT support or junior systems role. I can work remotely from Spain or take an on-site or hybrid role near Estepa and Puente Genil. I can start immediately.",
       "education_and_languages": "Spanish vocational qualification in IT systems and networking (SMR), ILERNA, March 2026. Studying network systems administration (ASIR) at ILERNA since September 2026. Cisco CCST Networking and Cybersecurity (2025), Microsoft Azure Fundamentals AZ-900 (2026) and Google Cybersecurity. I work in Spanish (native) and French (professional). I lived in Grenoble for eight years.",
       "scope_note": "The support and H-SHIELD examples use fictional data. The Ubuntu report covers my test environment.",
       "evidence": [
