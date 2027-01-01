@@ -50,7 +50,7 @@
 <h2 class="label" id="encaje-title">Tres problemas que sé abordar</h2>
 <div class="three">
 <a href="encaje-sistemas.html#traspaso"><span class="eyebrow">01 &nbsp; / &nbsp; Soporte N1</span><h3>¿Qué necesita saber el siguiente técnico?</h3><span class="go">Ver la nota para segundo nivel <b>→</b></span></a>
-<a href="casos/automatizacion.html"><span class="eyebrow">02 &nbsp; / &nbsp; Bash e IA local</span><h3>¿Cómo documento una sesión sin repetir el trabajo?</h3><span class="go">Ver el informe y la revisión <b>→</b></span></a>
+<a href="encaje-ia.html"><span class="eyebrow">02 &nbsp; / &nbsp; Automatización e IA</span><h3>¿Cuándo conviene parar una automatización?</h3><span class="go">Ver el caso de FARO <b>→</b></span></a>
 <a href="casos/bastionado.html"><span class="eyebrow">03 &nbsp; / &nbsp; Ubuntu en laboratorio</span><h3>¿Qué cambios llevaron el índice Lynis de 68 a 87?</h3><span class="go">Comparar las dos auditorías <b>→</b></span></a>
 </div>
 </section>
@@ -60,7 +60,7 @@
 <div class="row heading"><h2 id="projects-title">Experiencia y proyectos</h2><a href="evidencias.html" class="go">Fuentes y documentos <b>→</b></a></div>
 <div id="tools" hidden>
 <div class="filters" role="group" aria-label="Filtrar por área">
-<button type="button" data-filter="all" aria-pressed="true">Todo</button><button type="button" data-filter="tech" aria-pressed="false">Sistemas y soporte</button><button type="button" data-filter="ai" aria-pressed="false">IA y producto</button><button type="button" data-filter="people" aria-pressed="false">Comunicación</button>
+<button type="button" data-filter="all" aria-pressed="true">Todo</button><button type="button" data-filter="tech" aria-pressed="false">Sistemas y soporte</button><button type="button" data-filter="ai" aria-pressed="false">Automatización e IA</button><button type="button" data-filter="people" aria-pressed="false">Comunicación</button>
 </div>
 <label class="search"><span class="sr">Buscar experiencia o tecnología</span><input id="project-search" type="search" placeholder="Buscar por proyecto o tecnología"></label>
 </div>
@@ -72,13 +72,13 @@
 </article>
 <article class="project" id="pipeline" data-area="tech ai" data-key="Linux inteligencia artificial IA local terminal Bash Markdown Pandoc documentación PDF DOCX automatización operaciones digitales">
 <div><div class="eyebrow">Automatización · 2025</div><h3><a href="casos/automatizacion.html">De la terminal al informe</a></h3></div>
-<div><p>Con Bash registro los comandos de la sesión. Gemma 2B propone explicaciones que reviso contra el registro original antes de exportar el informe.</p><div class="sub"><a href="assets/img/proyecto_pipeline1.jpg">Captura del informe →</a> <a href="ialocal.html">Otra práctica con Mistral →</a></div></div><a class="go" href="casos/automatizacion.html">Ver el proceso <b>→</b></a>
+<div><p>Bash registró tres comandos. Gemma 2B explicó el primero en último lugar. Comparé el borrador con la sesión original para que otro técnico pudiera repetir la prueba en orden.</p><div class="sub"><a href="assets/img/proyecto_pipeline1.jpg">Captura del informe →</a> <a href="ialocal.html">Otra práctica con Mistral →</a></div></div><a class="go" href="casos/automatizacion.html">Ver el proceso <b>→</b></a>
 </article>
 <article class="project" id="hardening" data-area="tech" data-key="Kernel PAM Auditd USBGuard seguridad Linux hardening sistemas">
 <div><div class="eyebrow">Linux · Laboratorio de 2025</div><h3><a href="casos/bastionado.html">Bastionado de Ubuntu</a></h3></div>
 <div><p>En Ubuntu 24.04 reforcé la autenticación con PAM, activé las actualizaciones automáticas y centralicé los registros con rsyslog. Al repetir la auditoría, el índice de Lynis pasó de 68 a 87 sobre 100.</p><div class="sub"><a href="docs/Rafael_MPerez_Bastionado_Ubuntu24.04_Informe_Tecnico.pdf">Informe técnico original →</a><a href="muestras/lynis.png">Ver tabla de resultados →</a></div></div><a class="go" href="casos/bastionado.html">Ver medición <b>→</b></a>
 </article>
-<article class="project" id="herrera" data-area="ai people" data-key="dirección creativa IA aplicada inteligencia artificial operaciones digitales catálogo producto digital distribución cultura vídeo web automatización medios prensa música reel audiovisual">
+<article class="project" id="herrera" data-area="ai people" data-key="dirección creativa IA aplicada inteligencia artificial operaciones digitales catálogo producto digital distribución cultura vídeo web automatización medios prensa música reel audiovisual FARO calidad duplicados adjuntos subtítulos">
 <div class="film spotlight">
 <a class="case-target" href="casos/herrera-hoy.html" aria-label="Ver el caso de Herrera Hoy, mi productora audiovisual independiente">
 <div class="frame"><picture><source type="image/avif" srcset="muestras/puente-genil.avif"><img src="muestras/puente-genil.jpg" loading="lazy" decoding="async" width="836" height="471" alt="Un niño le da la mano a su padre en una calle de Puente Genil. Escena de Herrera Hoy."></picture></div>
@@ -87,8 +87,8 @@
 <a class="reel" href="https://herrerahoy.es/productora/" aria-label="Ver muestra · 54 s de Herrera Hoy"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3v18l15-9Z"/></svg>Ver muestra · 54 s</a>
 </div>
 <div><div class="eyebrow">Proyecto propio · 2026–actualidad</div><h3><a href="casos/herrera-hoy.html">Encontrar una canción sin saber el título</a></h3>
-<p>En Herrera Hoy organicé el catálogo por pueblos. Así, quien vive lejos puede encontrar la canción de su localidad y enviársela a su familia. Para la difusión utilizo FARO, que me ayuda a detectar propuestas repetidas.</p>
-<div class="sub"><a href="casos/herrera-hoy.html#demo-faro">Probar el control de duplicados →</a><a href="casos/herrera-hoy.html#respuesta">Ver la repercusión y las fuentes →</a></div></div>
+<p>En Herrera Hoy organicé el catálogo por pueblos. Así, quien vive lejos puede encontrar la canción de su localidad y enviársela a su familia. Con FARO reviso las propuestas a medios. Una sobre Olvera ya figuraba como duplicada, así que la dejé sin destinatario.</p>
+<div class="sub"><a href="encaje-ia.html#faro">Cómo reviso los borradores →</a><a href="casos/herrera-hoy.html#demo-faro">Probar el control de duplicados →</a><a href="casos/herrera-hoy.html#respuesta">Ver la repercusión y las fuentes →</a></div></div>
 <div class="response"><blockquote>«Gracias por lo que has hecho, quizás así nos escuchen.»</blockquote>
 <a class="credit" href="https://www.facebook.com/groups/795057120607482/posts/27054054000947769/?comment_id=27065696819783487">Facebook · Almayate · 19 de mayo de 2026 →</a></div>
 </article>
@@ -131,7 +131,7 @@
 <div><p class="label">Perfil profesional</p><h2 id="perfil-title">Cómo trabajo</h2>
 <p id="criterio-profesional" class="lead">Me gusta resolver problemas reales. Primero te pregunto qué intentabas hacer y dónde te quedaste. Antes de cerrar la incidencia, te pido que lo pruebes conmigo.</p>
 <p>Viví ocho años en Grenoble y trabajé en francés. En 2026 terminé el ciclo de Sistemas Microinformáticos y Redes, empecé el grado superior de ASIR y desarrollé el catálogo de Herrera Hoy.</p>
-<div class="areas"><a href="encaje-sistemas.html">Sistemas y seguridad →</a><a href="encaje-ia.html">IA y automatización →</a><a href="encaje-producto.html">Producto digital →</a><a href="encaje-formacion.html">Formación y comunicación →</a></div>
+<div class="areas"><a href="encaje-sistemas.html">Sistemas y seguridad →</a><a href="encaje-ia.html">Automatización e IA aplicada →</a><a href="encaje-producto.html">Producto digital →</a><a href="encaje-formacion.html">Formación y comunicación →</a></div>
 </div>
 <div class="bio" id="certificaciones">
 <h3>Formación y herramientas</h3>

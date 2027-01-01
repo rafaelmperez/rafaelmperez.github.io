@@ -1,6 +1,6 @@
 {
   "format": "portfolio-evidence-v1 (custom, not an ATS standard)",
-  "status": "R16",
+  "status": "R18",
   "support_example": {
     "url": "encaje-sistemas.html#ticket",
     "type": "Simulación didáctica con datos ficticios"
@@ -49,7 +49,8 @@
           "other_sources": [
             "https://herrerahoy.es/productora/",
             "https://priegodigital.es/noticia/17233-esto-es-priego-una-cancion-creada-con-inteligencia-artificial-que-rinde-homenaje-a-priego-de-cordoba",
-            "https://herrerahoy.es/"
+            "https://herrerahoy.es/",
+            "https://rafaelmperez.com/encaje-ia.html#faro"
           ]
         },
         {
@@ -133,7 +134,8 @@
           "other_sources": [
             "https://herrerahoy.es/fr/productora/",
             "https://priegodigital.es/noticia/17233-esto-es-priego-una-cancion-creada-con-inteligencia-artificial-que-rinde-homenaje-a-priego-de-cordoba",
-            "https://herrerahoy.es/"
+            "https://herrerahoy.es/",
+            "https://rafaelmperez.com/encaje-ia.html#faro"
           ]
         },
         {
@@ -217,7 +219,8 @@
           "other_sources": [
             "https://herrerahoy.es/en/productora/",
             "https://priegodigital.es/noticia/17233-esto-es-priego-una-cancion-creada-con-inteligencia-artificial-que-rinde-homenaje-a-priego-de-cordoba",
-            "https://herrerahoy.es/"
+            "https://herrerahoy.es/",
+            "https://rafaelmperez.com/encaje-ia.html#faro"
           ]
         },
         {
@@ -279,14 +282,14 @@
       ]
     },
     {
-      "label": "IA y automatización",
+      "label": "Automatización e IA aplicada",
       "url": "encaje-ia.html",
-      "scope": "En Herrera Hoy uso FARO para evitar que dos propuestas lleguen al mismo medio. En mis prácticas de sistemas uso Bash y un modelo local para documentar sesiones de terminal.",
+      "scope": "Uso FARO para revisar propuestas de Herrera Hoy, verifico subtítulos con el audio y comparo informes generados por IA local con el registro original de Bash.",
       "cases": [
+        "casos/herrera-hoy.html",
         "casos/automatizacion.html",
         "casos/gmail.html",
-        "casos/tts.html",
-        "casos/herrera-hoy.html"
+        "casos/tts.html"
       ]
     },
     {
@@ -404,6 +407,28 @@
       "url": "https://rafaelmperez.com/casos/herrera-hoy.html#faro",
       "uses_fictional_data": true,
       "sends_email": false
+    }
+  },
+  "draft_review": {
+    "date": "2027-01-01",
+    "source": "Resumen propio de una revisión asistida por IA. Incluye varios proyectos. Registro privado.",
+    "url": "https://rafaelmperez.com/encaje-ia.html#recuento",
+    "reviewed": 165,
+    "edited": 127,
+    "edits": {
+      "subject_and_body": 103,
+      "body_only": 10,
+      "subject_only": 14
+    },
+    "unchanged": 24,
+    "pending_attachment_check": 14,
+    "requiring_new_approval_within_edited": 13,
+    "sent_during_review": 0,
+    "demo": {
+      "url": "https://rafaelmperez.com/encaje-ia.html#simulacion",
+      "uses_fictional_data": true,
+      "sends_email": false,
+      "uses_live_model": false
     }
   }
 }
