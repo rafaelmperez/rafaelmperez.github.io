@@ -1,126 +1,42 @@
-# 💻 Portafolio Técnico · Rafael M. Pérez  
+# Rafael Moreno Pérez
 
-![Banner](https://rafaelmperez.github.io/assets/img/proyectoweb.v1.webp)  
+**Soporte técnico, automatización e IA aplicada · Español y francés**
 
-**Sysadmin Junior | Enfocado en Ciberseguridad**  
-Certificado en **Cisco CCST Cybersecurity & Networking** · Estudiante de ASIR  
-Idiomas: 🇫🇷 Francés C1 | 🇪🇸 Español nativo  
+[Portafolio](https://rafaelmperez.com/) · [CV en PDF](https://rafaelmperez.com/perfil-es.pdf) · [Profil en français](https://rafaelmperez.com/perfil-fr.html) · [English profile](https://rafaelmperez.com/perfil-en.html) · [Contacto](mailto:rmp.blueteam@proton.me)
 
----
+En REVEX France atendí incidencias de primer nivel en francés entre 2022 y 2025. Al pasar un caso a segundo nivel, documentaba las pruebas para que el usuario no tuviera que contar su historia otra vez.
 
-## 📌 Sobre mí  
+Busco un puesto en soporte, sistemas u operaciones digitales. Soy técnico en Sistemas Microinformáticos y Redes y curso Administración de Sistemas Informáticos en Red.
 
-Hola, soy **Rafael M. Pérez**, estudiante de **Administración de Sistemas Informáticos en Red (ASIR)** y apasionado por la **ciberseguridad** y la **infraestructura IT**.  
+## Casos que puedes comprobar
 
-Me especializo en:  
-- Protección de servidores y redes.  
-- Automatización con **Bash** y **Ansible**.  
-- Cloud (AWS, Azure).  
-- Hardening, monitorización y despliegue seguro de servicios.  
+| Problema | Mi trabajo | Muestra |
+| --- | --- | --- |
+| Una compañera no puede abrir una carpeta | Delimitar el fallo, revisar permisos y confirmar el acceso con ella | [Simulación con respuesta en francés](https://rafaelmperez.com/encaje-sistemas.html#ticket) |
+| Documentar una sesión a mano | Registrar comandos con Bash y revisar las explicaciones de Gemma 2B | [Terminal e informe original](https://rafaelmperez.com/casos/automatizacion.html) |
+| Dos personas van a escribir al mismo medio | Comparar el historial del medio, la dirección y la obra | [Simulación de FARO con datos ficticios](https://rafaelmperez.com/casos/herrera-hoy.html#faro) |
+| Comprobar qué cambia tras una intervención en Ubuntu | Repetir la auditoría en laboratorio y comparar los resultados | [Informe y medición de Lynis](https://rafaelmperez.com/casos/bastionado.html) |
 
-Cada proyecto en este repositorio es una **práctica real**, diseñada para aprender, crecer y aportar valor en entornos profesionales.  
+## Herrera Hoy
 
----
+Creé [Herrera Hoy](https://herrerahoy.es/productora/), mi productora audiovisual independiente. Investigo cada lugar, escribo las letras y dirijo la producción con apoyo de IA. Organicé el catálogo por localidades para que se pueda encontrar una canción sin recordar el título.
 
-## 🛠️ Habilidades principales  
+La [respuesta del público](https://rafaelmperez.com/casos/herrera-hoy.html#respuesta) incluye comentarios y el desglose de una muestra de 42 publicaciones de Facebook. En el [registro de evidencias](https://rafaelmperez.com/evidencias.html) están las fuentes y el alcance de cada trabajo.
 
-- Administración de **Windows y Linux**  
-- Ciberseguridad ofensiva y defensiva  
-- **Automatización:** Ansible · Bash  
-- **Cloud:** AWS · Azure  
-- Monitorización y hardening de servidores  
-- Desarrollo web técnico y responsive  
-- Idiomas: **Francés C1**  
+## Otros proyectos y prácticas
 
-🧰 **Herramientas:**  
-Visual Studio Code · Kali Linux · Linux · Windows · Python · Grafana · Ansible · Bash · GitHub  
+- [Narración web y síntesis de voz](https://rafaelmperez.com/casos/tts.html)
+- [Ejercicio H-SHIELD sobre continuidad del servicio](https://rafaelmperez.com/casos/h-shield.html)
+- [Práctica de administración de UFW](https://rafaelmperez.com/activacionufw.html)
+- [Práctica con IA local](https://rafaelmperez.com/ialocal.html)
+- [Presentación del portafolio en audio](https://rafaelmperez.com/sounds/proyectoweb.aac)
 
----
+## Formación
 
-## 📂 Proyectos destacados  
+Técnico en SMR · ASIR en curso · Cisco CCST Networking y Cybersecurity · Microsoft Azure Fundamentals (AZ-900) · Google Cybersecurity · [Diplomas de formación complementaria](https://rafaelmperez.com/docs/Diplomas_Publicos_final.pdf).
 
-### 🔐 Portafolio técnico central  
-➡️ [Ver proyecto](https://rafaelmperez.github.io/)  
-Portafolio diseñado desde cero con un enfoque funcional y escalable. Más que un escaparate, es una herramienta práctica para organizar, documentar y desplegar proyectos en entornos distribuidos.  
+## Sitio web
 
-🎧 [Versión en audio](https://rafaelmperez.github.io/sounds/proyectoweb.aac)  
+HTML, CSS y JavaScript en GitHub Pages. El contenido se puede leer sin JavaScript. La búsqueda, los filtros y las simulaciones interactivas funcionan en el navegador. El formulario de contacto utiliza Formspree.
 
----
-
-### 🕵️ Hidden Service en Tor (.onion)  
-Proyecto autoalojado en **Raspberry Pi 2**, accesible solo mediante la red **Tor**.  
-Prioriza **privacidad, eficiencia y resiliencia**, demostrando cómo ofrecer servicios estáticos en entornos limitados con seguridad y control total.  
-
-🔗 [Enlace .onion (requiere Tor)](http://xwzrrbprgbg324sgzacioafol47j3smjwvatbfwys2cqqr6q4ridanyd.onion/)  
-
-🎧 [Versión en audio](https://rafaelmperez.github.io/sounds/proyectoonion.aac)  
-
----
-
-### 🎙️ Narrador web con voz personalizada  
-Proyecto inclusivo que integra narraciones generadas mediante IA a partir de mi **propia voz**.  
-Convierte textos de la web en audio con entonación natural, mejorando la **accesibilidad** y la **experiencia de usuario (UX)**.  
-
-🎧 [Versión en audio](https://rafaelmperez.github.io/sounds/proyectoia.aac)  
-
----
-
-## 🧪 Retos y microproyectos técnicos  
-
-### 🛡️ Implementación de Firewall con UFW  
-➡️ [Ver proceso](https://rafaelmperez.github.io/activacionufw.html)  
-Configuración y activación de **UFW** en Linux con políticas restrictivas, acceso seguro por SSH y verificación de seguridad.  
-
-🎧 [Versión en audio](https://rafaelmperez.github.io/sounds/microproyecto1.aac)  
-
----
-
-### 📊 Sistema de Detección de Intrusos con Grafana *(en desarrollo)*  
-Implementación de un **IDS** en Linux, con detección de intentos de acceso sospechosos y visualización en tiempo real mediante **Grafana**.  
-
----
-
-### ⚔️ Laboratorio de Pentesting Local *(en desarrollo)*  
-Entorno con **Metasploitable, OWASP Juice Shop y Kali Linux**, para pruebas de explotación y hardening.  
-Documentado como un informe profesional para comprender vectores de ataque y defensas aplicadas.  
-
----
-
-## 📜 Certificaciones  
-
-- 🏅 **Cisco CCST Cybersecurity** (2025)  
-- 🏅 **Cisco CCST Networking** (2025)  
-
----
-
-## 📚 Cursos relevantes  
-
-- `IFCM026PO – Seguridad Informática y Firma Digital` (50h)  
-- `IFCT0087 – Ciberseguridad Básica` (60h)  
-
----
-
-## 📄 CV  
-
-📎 [Ver CV en PDF](https://rafaelmperez.github.io/assets/docs/CV_RafaelPerez.pdf)  
-
----
-
-## 📬 Contacto  
-
-- ✉️ Email: **sysadminweb@proton.me**  
-- 🌐 [Portfolio Online](https://rafaelmperez.github.io/)  
-
----
-
-## ✅ Estado del servidor  
-
-- Certificado SSL activo  
-- Protección contra scripts maliciosos  
-- Servidor Tor con **Fail2ban**  
-- Actualizaciones periódicas  
-- Seguridad verificada en **SSL Labs (A+)**  
-
----
-
-👨‍💻 *Desarrollado por Rafael M. Pérez · HTML5 · CSS · JavaScript · GitHub Pages*  
+Las tipografías se sirven desde este repositorio con sus licencias [DM Sans](fonts/dm-sans-OFL.txt) y [Fraunces](fonts/fraunces-OFL.txt).
